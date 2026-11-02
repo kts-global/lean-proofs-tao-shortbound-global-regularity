@@ -1,0 +1,218 @@
+[
+ {
+  "declaration": "mild_restrict",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "shortBound_iff_allTimes",
+  "role": "BRIDGE",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "viscosityScaling_holds",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "subcriticalBootstrapMono_imp",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "h1_iterate",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "hsNormSq_nonneg'",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "shortBound_implies_qualitative_mono",
+  "role": "BRIDGE",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "modeSq_pos'",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "leray_algebra",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "leray_div",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "leray_field_div",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "sum_k_integral_zero",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "divFreePreserved_holds",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "modeSq_neg",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "weight_neg",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "heatMult_neg",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "conjFlip_conjFlip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "conjFlip_sub",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "hsNormSqS_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "inHsS_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "inHs_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "hsNormSq_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "leray_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "tsum_flip_aux",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "flip_term_algebra",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "nonlin_flip",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "conjV_apply",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "conj_integral",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "flip_integrand",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "flip_mild",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "realPreserved_holds",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "bootPhi_mono",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "bootPhi_bound",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "subcriticalBootstrapMono_holds",
+  "role": "LEMMA",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "qualitative_of_shortBound",
+  "role": "BRIDGE",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ },
+ {
+  "declaration": "core_global_of_shortBound",
+  "role": "TARGET",
+  "ecr_battery_check": "ACCEPT",
+  "reason": "battery receipt accepted"
+ }
+]

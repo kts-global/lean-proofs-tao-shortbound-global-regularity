@@ -1,0 +1,20 @@
+=== token scan
+RESULT: PASS (token scan: 0 hits in 35 Lean files)
+=== verify-online.sh (scan, build from source against linked prebuilt deps, Verification + ECR, check)
+verify exit=0 seconds=187
+Build completed successfully (8959 jobs).
+RESULT: PASS (58 axiom-policy checks)
+sorry warnings in build.log: 0
+Build completed successfully (8959 jobs)
+lake-manifest.json: OK
+ECR-DEFEQ: ECR-DEFEQ ShortBound=GlobalRegularityTorus:false GlobalRegularityTorus=True:false ShortBound=True:false Qualitative=GlobalRegularityTorus:false
+=== mutation tests
+ok   M0_control_pass elaborates (expected)
+ok   M1_drop_premise rejected (expected): TaoShortBound/_MutationProbe.lean:2:57: error: Type mismatch
+ok   M2_weaken_conclusion rejected (expected): TaoShortBound/_MutationProbe.lean:2:90: error: Type mismatch
+ok   M3_unproved_in_assert_list rejected (expected): TaoShortBound/_MutationProbe.lean:4:2: error: AXIOM-POLICY FAILED: mutation_probe depends on non-standard axio
+RESULT: PASS (4/4 mutation checks)
+=== ECR battery (owner's S577 BatteryMeta.lean) on every theorem
+battery exit=0 seconds=34
+36
+RC3_NODE_DONE

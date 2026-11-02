@@ -1,0 +1,4 @@
+rc3 build.log: lines containing 'declaration uses' (an unproved declaration): 0
+scripts/scan-tokens.sh: 0 hits for sorry, admit, axiom, native_decide, unsafe, implemented_by, opaque, extern, csimp in any Lean source, code or comments.
+Whole-project audit (evidence/project-audit.txt): no theorem depends on the unproved-declaration marker; no postulate, opaque, unsafe, partial, implemented_by or extern declaration.
+scripts/verify-online.sh fails if the build log contains any such warning; scripts/mutation-tests.sh checks that an unproved theorem in the assert list fails the build.

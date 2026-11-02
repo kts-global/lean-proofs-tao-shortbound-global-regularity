@@ -1,0 +1,591 @@
+{
+ "package": "lean-proofs-tao-shortbound-global-regularity",
+ "version": "0.1.0",
+ "state": "RELEASE CANDIDATE rc6 (not independently reviewed); published as a pre-release only if every gate passes",
+ "frozen_utc": "2026-11-02T15:35:08Z",
+ "integrity_note": "sha256 values are external distribution-integrity checks of file bytes only. They authenticate file/archive correspondence; they do not establish mathematical truth.",
+ "toolchain": "leanprover/lean4:v4.34.1",
+ "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+ "dependencies": [
+  {
+   "name": "mathlib",
+   "url": "https://github.com/leanprover-community/mathlib4.git",
+   "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+  },
+  {
+   "name": "plausible",
+   "url": "https://github.com/leanprover-community/plausible",
+   "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c"
+  },
+  {
+   "name": "LeanSearchClient",
+   "url": "https://github.com/leanprover-community/LeanSearchClient",
+   "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707"
+  },
+  {
+   "name": "importGraph",
+   "url": "https://github.com/leanprover-community/import-graph",
+   "rev": "e928b72544873815af278d38681b31c0293588e3"
+  },
+  {
+   "name": "proofwidgets",
+   "url": "https://github.com/leanprover-community/ProofWidgets4",
+   "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  {
+   "name": "aesop",
+   "url": "https://github.com/leanprover-community/aesop",
+   "rev": "355695d523e41d0554926416cba2a2b3544fbbc9"
+  },
+  {
+   "name": "Qq",
+   "url": "https://github.com/leanprover-community/quote4",
+   "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259"
+  },
+  {
+   "name": "batteries",
+   "url": "https://github.com/leanprover-community/batteries",
+   "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2"
+  },
+  {
+   "name": "Cli",
+   "url": "https://github.com/leanprover/lean4-cli",
+   "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204"
+  }
+ ],
+ "accepted_source": {
+  "path": "TaoShortBound/Tao_S547_filled.lean",
+  "bytes": 32631,
+  "sha256": "89a1320ccdeef08fd32c100c3e9303c326b91ad46d039cc4a05a69a0233b7f46",
+  "note": "derived from the original accepted file (34,200 bytes): two renames, three declarations removed, comment corrections; remaining code equal to the original's code (docs/SOURCE_CHANGES.md)"
+ },
+ "import_closure_modules": [
+  "ComparatorChallenges.NavierStokesComplete",
+  "OpenObligations.Torus.Core",
+  "OpenObligations.Split.Scaling",
+  "OpenObligations.K2.K2a",
+  "OpenObligations.K2.K2b",
+  "OpenObligations.K2.K2c",
+  "OpenObligations.K2.K2d",
+  "OpenObligations.E3.LerayCore",
+  "OpenObligations.Closed.K3",
+  "OpenObligations.K5.K5aClosed",
+  "OpenObligations.K5.Fidelity",
+  "OpenObligations.K5.K5bMink",
+  "OpenObligations.K4s.K4s",
+  "OpenObligations.K5.K5bClosed",
+  "OpenObligations.K5.NC",
+  "OpenObligations.K5.Uniq",
+  "OpenObligations.K5.Restart",
+  "OpenObligations.K5.HeatCont",
+  "OpenObligations.K5.Incr",
+  "OpenObligations.K5.K5c",
+  "OpenObligations.K5.Picard1",
+  "OpenObligations.K5.Picard2a",
+  "OpenObligations.K5.Picard3",
+  "OpenObligations.K5.Local",
+  "OpenObligations.K5.Maximal",
+  "OpenObligations.K5.Smooth",
+  "OpenObligations.K5.Tau",
+  "OpenObligations.K5.Glue",
+  "OpenObligations.K5.Blowup",
+  "OpenObligations.K5.Lowreg",
+  "OpenObligations.K5.Bootstrap"
+ ],
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 74,
+   "sha256": "d54ce55cd79237922691c16da72101a65798967562c8317d4fc4536a9285224d"
+  },
+  {
+   "path": ".github/workflows/verify.yml",
+   "bytes": 1855,
+   "sha256": "13b235ba1e52b4d49b819378d80c0ef04a05bd7b063a8be4ab61d9caa82f1a56"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 57,
+   "sha256": "ba68b6ce1e08f6bea2c7e08aee57b2655a868e7fc4fb8f57a8c678725564eb53"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 1561,
+   "sha256": "58dd98a48041cf4bad0b6be266b3e8442eb8974ac18f227dc84ba2b73721c286"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 1234,
+   "sha256": "20eefed7ca19087a1b3890ae67ff3e1b7888a21b4fecf01304fb1c7470ae0a93"
+  },
+  {
+   "path": "ComparatorChallenges/NavierStokesComplete.lean",
+   "bytes": 14197,
+   "sha256": "b29eadf7b093913a18a9220daf9a62ea29bf2698260289e4932dfad741e51018"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "bytes": 345,
+   "sha256": "924c177813d101d4cac32ca8d62d5a26d225e70d6e0c09d4405891c68622d9aa"
+  },
+  {
+   "path": "docs/ASSUMPTIONS_AND_TRUST.md",
+   "bytes": 1476,
+   "sha256": "a46f6898e9a3fd51da5b6819b44e090f2d6cedbe849801c7dd0e56417dd5264d"
+  },
+  {
+   "path": "docs/ECR.md",
+   "bytes": 4843,
+   "sha256": "849dc6b504d4858e4b6908e745877f1984d1c4b1dfe53069174008b11f863118"
+  },
+  {
+   "path": "docs/KNOWN_LIMITATIONS.md",
+   "bytes": 1853,
+   "sha256": "9fab9c9f7eb4a8d0d2a4eee39a759a8cc7a0d64ec4a47b9753aae294c7d8caec"
+  },
+  {
+   "path": "docs/NAMING.md",
+   "bytes": 934,
+   "sha256": "76cea84fc726d1d3a103ae06098893d93329c3dfffefb20fe21bb4a5182cf6de"
+  },
+  {
+   "path": "docs/PLATFORM_SUPPORT.md",
+   "bytes": 313,
+   "sha256": "89b69343610d94cfc4557f752758c2425b2c2445c3181aa8f5d219265dd0b370"
+  },
+  {
+   "path": "docs/PROOF_GUIDE.md",
+   "bytes": 1621,
+   "sha256": "0c58b360f1e14be658566a108138139013c24f45bf9c8a2de9c8d2135062bcdf"
+  },
+  {
+   "path": "docs/PROVENANCE.md",
+   "bytes": 3322,
+   "sha256": "5aa855a963be62ac0ccaf2116e708cd47b8d84b0e85a989d860312e3353e58af"
+  },
+  {
+   "path": "docs/PROVENANCE_DIFF.md",
+   "bytes": 5065,
+   "sha256": "4ed0a0d8975448212fe4fb6bb50650663c0fc81c5a26ad059e52b0418e8ba004"
+  },
+  {
+   "path": "docs/PRUNING.md",
+   "bytes": 2001,
+   "sha256": "651e2824324903769859b2918f8a209ef1a0811e162c52de2b594589e03cea73"
+  },
+  {
+   "path": "docs/REBUILD_OFFLINE.md",
+   "bytes": 1860,
+   "sha256": "be1ad1cef8c04a1888960653a05534146a8aeaf2d8cc76c43a7887b62516b3c4"
+  },
+  {
+   "path": "docs/REBUILD_ONLINE.md",
+   "bytes": 901,
+   "sha256": "df84ef6616b682f7a4e25c489a847c10eb9d2463a00b2d3228a77ba47b3c5217"
+  },
+  {
+   "path": "docs/REVIEWER_CHECKLIST.md",
+   "bytes": 886,
+   "sha256": "5286378191c7bda57b740c6a601b47f63d9d2589bb3d53ec415cffc0a7a914ed"
+  },
+  {
+   "path": "docs/SOURCE_CHANGES.md",
+   "bytes": 2076,
+   "sha256": "3df43d00c3d6d152285f25286ea43da7182ea0382bf83fb9493a939d4dec4f76"
+  },
+  {
+   "path": "docs/STATEMENT_CORRESPONDENCE.md",
+   "bytes": 5603,
+   "sha256": "6af7aaed305eef0129f0de06ec40f70f2afc3c1303341ce9664bb95573a84de0"
+  },
+  {
+   "path": "docs/STATEMENTS.md",
+   "bytes": 4267,
+   "sha256": "98732c59ceeb778de6099b81496326ec83f044872671d7be86bd398c8e3f5f48"
+  },
+  {
+   "path": "docs/THIRD_PARTY.md",
+   "bytes": 534,
+   "sha256": "6cf4f1671af6c879612f01d1132b9105960d74580cea804d6cac66e2ca933eb4"
+  },
+  {
+   "path": "evidence/axiom-report.txt",
+   "bytes": 6270,
+   "sha256": "cd8c1f97afd1306d9536f2d62b1e2d65563bc906e39aa61da7d556b90727c958"
+  },
+  {
+   "path": "evidence/build-tail.log",
+   "bytes": 1230,
+   "sha256": "c24e7b48ad172f193a40cb13e4d9cf8b71559d05bf310a2a01ea8e923edc72d0"
+  },
+  {
+   "path": "evidence/ecr/all-36-theorems-direct-battery-run.txt",
+   "bytes": 34135,
+   "sha256": "968eb55acc532c167ecb0fe89e96d65db43c0ff1fa753d3d0835520667e9b9d1"
+  },
+  {
+   "path": "evidence/ecr/all-36-theorems-direct-battery-verdicts.json",
+   "bytes": 4855,
+   "sha256": "9f3933167906bc77d6452f8a0a95f20a6fba5223ced7be9726a199f468c33dcf"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-core-global-of-shortbound.receipt.json",
+   "bytes": 147,
+   "sha256": "621cbe1c460e71fb2f3e9869a0c5c4ad94e30bb797ebf384803102118fe172ec"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-core-global-of-shortbound.result.json",
+   "bytes": 4936,
+   "sha256": "a25ae974b4f6586bc2666434ae03f1f2c75781b8d0134da4e6a4d7d1e0832082"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-core-global-of-shortbound_dc_stdout.txt",
+   "bytes": 6539,
+   "sha256": "c9da1b388a6e340bb3669418ef22c6ad8314a7dd0126bab4181fbc5c0b06ea7c"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-qualitative-of-shortbound.receipt.json",
+   "bytes": 147,
+   "sha256": "9eb6e1120711784fe2edd069cab2e773b89850e2b3c651b0cbdde3c2167b529a"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-qualitative-of-shortbound.result.json",
+   "bytes": 4817,
+   "sha256": "65d104fa1876365e24579383f2771f2f54569ea490a59d3503617faf3f2cd99b"
+  },
+  {
+   "path": "evidence/ecr/dc.r113-tao-qualitative-of-shortbound_dc_stdout.txt",
+   "bytes": 6524,
+   "sha256": "c7a948809297316a52a5730b4b7fb6428a72c5da712cb01bee1e9685f10bba02"
+  },
+  {
+   "path": "evidence/ecr/ecr_core_global_of_shortBound_CLAY3_OpenObligations_Torus_Tao_core_global_of_shortBound-v1.json",
+   "bytes": 5222,
+   "sha256": "055cb84eb490f9d13c3acc8237bd5cc79de03cc4e0695607672492dc41b16d72"
+  },
+  {
+   "path": "evidence/ecr/ecr_qualitative_of_shortBound_CLAY3_OpenObligations_Torus_Tao_qualitative_of_shortBound-v1.json",
+   "bytes": 5175,
+   "sha256": "88b7fb65c102d0d91b6ffaf8dbee010f6b23f703ed1234535237471c42378ee5"
+  },
+  {
+   "path": "evidence/ecr/README.md",
+   "bytes": 1471,
+   "sha256": "4498204a1d1d14ecff84bed86faba28ea310360b2719ff7f3f3f501c36998214"
+  },
+  {
+   "path": "evidence/ecr-battery-verdicts.json",
+   "bytes": 4856,
+   "sha256": "85f18c159f34be4c88f6d6ab46e73a2d26c57ae212d4d3f861e6d3a412662f8d"
+  },
+  {
+   "path": "evidence/ecr-battery.txt",
+   "bytes": 34559,
+   "sha256": "575f58624015b598378fcc4e0eed3bcd9991f5932b083e0d1e62237942749047"
+  },
+  {
+   "path": "evidence/licence-comparison-with-R2R1.md",
+   "bytes": 1156,
+   "sha256": "f9cbaea46953cb0061b0b7c8d0e02c46771e10cb9acf31969b95db81158fd6e6"
+  },
+  {
+   "path": "evidence/no-unproved-declarations.txt",
+   "bytes": 586,
+   "sha256": "3c2060ea0fb94a856da59f17673391d34c8812a9f325a8cb7cc6b7aa45a2e1d9"
+  },
+  {
+   "path": "evidence/project-audit.txt",
+   "bytes": 434,
+   "sha256": "8e6151adbe35ccc1ac442d3dd9a3758425a77a5936763972b08b50938369b488"
+  },
+  {
+   "path": "evidence/theorem-types.txt",
+   "bytes": 20415,
+   "sha256": "8c4d12c3f7ee736fee5c05e12d78c4ba9f651db76c114d7244bc1b742d1704b7"
+  },
+  {
+   "path": "evidence/verify-online.log",
+   "bytes": 1105,
+   "sha256": "eed4577980be1f8cbf74fa721b7d5e26014095f59977cb9a69868fc786d55eb8"
+  },
+  {
+   "path": "lake-manifest.json",
+   "bytes": 3254,
+   "sha256": "a66112b43014a1d6d025ce3852f19d599ddca3e4c70de549b695e27c127e9f42"
+  },
+  {
+   "path": "lakefile.toml",
+   "bytes": 837,
+   "sha256": "46cc5d8c4d102182ec46dceda3e3d74a57cc7bc3836c7a44469bd6e29480259f"
+  },
+  {
+   "path": "lean-toolchain",
+   "bytes": 25,
+   "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "NOTICE",
+   "bytes": 1189,
+   "sha256": "9c89103dd8943dfe79e18a755e286fcec017a65a62121117aab2597c2d2b2f3e"
+  },
+  {
+   "path": "OpenObligations/Closed/K3.lean",
+   "bytes": 3927,
+   "sha256": "c26320567f5f71d9266e1355f2c6f92234c443a2c6c98e7ec3f22299822a5e63"
+  },
+  {
+   "path": "OpenObligations/E3/LerayCore.lean",
+   "bytes": 5723,
+   "sha256": "5f0b2aa23a0e7e70108de540297813328a4ad6b27d578dd338ebc14702759070"
+  },
+  {
+   "path": "OpenObligations/K2/K2a.lean",
+   "bytes": 7025,
+   "sha256": "470e3ca6c33822e8ffa6570aa5d196f3ed17e7bb54c0a5144ca8cc63f519be92"
+  },
+  {
+   "path": "OpenObligations/K2/K2b.lean",
+   "bytes": 5574,
+   "sha256": "570089fed919b5c00809f6575954d1af9f39e3bf7662de8598f9bc3beef6188b"
+  },
+  {
+   "path": "OpenObligations/K2/K2c.lean",
+   "bytes": 9190,
+   "sha256": "52506acba43b2ed449b88078b9d880db37923d467c4c3a88dbebb768ef1abaff"
+  },
+  {
+   "path": "OpenObligations/K2/K2d.lean",
+   "bytes": 4437,
+   "sha256": "cfd51a769d8f9d661e077c270de420dcebb2404a7ff9920825dc9eec5ff6cb84"
+  },
+  {
+   "path": "OpenObligations/K4s/K4s.lean",
+   "bytes": 8632,
+   "sha256": "6757db42a47ecdef3f7bbd3e9d53939a52c2be868b652cf23581b3f6b41526a2"
+  },
+  {
+   "path": "OpenObligations/K5/Blowup.lean",
+   "bytes": 3447,
+   "sha256": "deb1c5011f7d511925d48f1c02448332ab717a6287a57b2280b7457c7f34f62d"
+  },
+  {
+   "path": "OpenObligations/K5/Bootstrap.lean",
+   "bytes": 11669,
+   "sha256": "f920510f7d28166b642384753a32142cb960d467f2669aafa94928c4098d3f07"
+  },
+  {
+   "path": "OpenObligations/K5/Fidelity.lean",
+   "bytes": 18479,
+   "sha256": "12d1f917264259556af28e1be4c96acb99c223bcdf32c90ac7aeaca3c3c870a4"
+  },
+  {
+   "path": "OpenObligations/K5/Glue.lean",
+   "bytes": 7668,
+   "sha256": "03ffd076cf3db31bf009ef49f51e015bfceef0a4d02886cef7a90e9df8abf442"
+  },
+  {
+   "path": "OpenObligations/K5/HeatCont.lean",
+   "bytes": 7301,
+   "sha256": "f6eaef8838b7a1124a1c44335addb8ef76c2863f79a87a79ff3430603cc5abfd"
+  },
+  {
+   "path": "OpenObligations/K5/Incr.lean",
+   "bytes": 21109,
+   "sha256": "f981094a69fe13fe1a99f67c30cd6576182c2cf900556bd92cf63713e8dc2196"
+  },
+  {
+   "path": "OpenObligations/K5/K5aClosed.lean",
+   "bytes": 10664,
+   "sha256": "b456336ee7da229648127bccaed43ca4ef13179a21c5cca62e5a65a2b3d5dc56"
+  },
+  {
+   "path": "OpenObligations/K5/K5bClosed.lean",
+   "bytes": 11647,
+   "sha256": "bba3bef68bebe5e6139f981ab92e0ebbd3ea58582c2cb5ad7dde6d3d78564719"
+  },
+  {
+   "path": "OpenObligations/K5/K5bMink.lean",
+   "bytes": 4689,
+   "sha256": "5d851ca8a13750ad530e55d504d7a4b1006c07a71aa8175b4bcae537882e2ffc"
+  },
+  {
+   "path": "OpenObligations/K5/K5c.lean",
+   "bytes": 9198,
+   "sha256": "bf576362ec35555751a537e94d15779d03006c0aa39c2ff33fccd0e0c0e743a7"
+  },
+  {
+   "path": "OpenObligations/K5/Local.lean",
+   "bytes": 2795,
+   "sha256": "152abedca19510eff77cbdcfc17d582302518e634e734b2969da21ba0fa6d592"
+  },
+  {
+   "path": "OpenObligations/K5/Lowreg.lean",
+   "bytes": 16723,
+   "sha256": "0c52f125c7de1f4b07436033d53d7fd7c3d05e6c7c76b60fdf6f128faa82585c"
+  },
+  {
+   "path": "OpenObligations/K5/Maximal.lean",
+   "bytes": 4096,
+   "sha256": "6c67b2264656f0fd0740d0ca18820d5372f00e0991af61291b10bf63fe5dbe3a"
+  },
+  {
+   "path": "OpenObligations/K5/NC.lean",
+   "bytes": 18803,
+   "sha256": "64268185e14dd8919b6fb647cbe4788f5bdc667525bbdad9affb7f1eeed88e62"
+  },
+  {
+   "path": "OpenObligations/K5/Picard1.lean",
+   "bytes": 13960,
+   "sha256": "5d230f0a918d1e7fa9e0a4e70ca0d3953719ec695573b18b82d48897dc87aafc"
+  },
+  {
+   "path": "OpenObligations/K5/Picard2a.lean",
+   "bytes": 9613,
+   "sha256": "47b54fe0179c4496fed442df7bfbbe4fa7ea2e9b413ce1aaa224e7308f6a1a23"
+  },
+  {
+   "path": "OpenObligations/K5/Picard3.lean",
+   "bytes": 8871,
+   "sha256": "84032c48c802779c43155f2193ec779f9893ed7a9818d0016611f67357e37de2"
+  },
+  {
+   "path": "OpenObligations/K5/Restart.lean",
+   "bytes": 8232,
+   "sha256": "3b9f7bbde38562e87643b91b332464dee3f71bd0c0aba3da1e48f96fe9e0947b"
+  },
+  {
+   "path": "OpenObligations/K5/Smooth.lean",
+   "bytes": 13106,
+   "sha256": "2d5e9a0061e2e77e5a4a1b4fea0c24ae7d20e5e281f1680fea0a36dc9f6e1484"
+  },
+  {
+   "path": "OpenObligations/K5/Tau.lean",
+   "bytes": 5854,
+   "sha256": "8967117dc9378e6b8d571e9c5d83db92941f32a3424f5601983792772faf516b"
+  },
+  {
+   "path": "OpenObligations/K5/Uniq.lean",
+   "bytes": 24244,
+   "sha256": "a62ad4b49c1e36964d88dde4b9ba85d4a379b463a026aa1efd6de9201e70b61a"
+  },
+  {
+   "path": "OpenObligations/Split/Scaling.lean",
+   "bytes": 9423,
+   "sha256": "003c4cf53dbf53f865440f9cd764b0432e9ffc11d64d35c7a0df6249379885bb"
+  },
+  {
+   "path": "OpenObligations/Torus/Core.lean",
+   "bytes": 4658,
+   "sha256": "893517543b7bf98b7c095df1ea129d0df003b8263f1c08713dd89ab7f3441171"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4805,
+   "sha256": "171ff1ff62a1e591af8571b7ee498762b9996a62d8c2a13905fc3f2f726b4553"
+  },
+  {
+   "path": "RELEASE_NOTES.md",
+   "bytes": 1224,
+   "sha256": "a07c5cdc77f43868311d3bfdefbd1421f545154df1d56c52ccf4b259b40a6a36"
+  },
+  {
+   "path": "REPO_DESCRIPTION.txt",
+   "bytes": 53,
+   "sha256": "e50c6fb6b547cb72c52b93c39140a7172c24a0294730f6273df21bb721eedd00"
+  },
+  {
+   "path": "results.json",
+   "bytes": 37272,
+   "sha256": "757d7edc38468d526d757d81a9ddeedaf289474174247158ff422ee1997cb0db"
+  },
+  {
+   "path": "scripts/check-results.sh",
+   "bytes": 1050,
+   "sha256": "93fdb62901d1937d8cee84113b35ae35be0777ee12e79e1e0318831fb116ccfc"
+  },
+  {
+   "path": "scripts/mutation-tests.sh",
+   "bytes": 1147,
+   "sha256": "9a66521e921ffd88d42454f9d8c8d23b81603cbebf387fa7f2b5c5b80431f2d6"
+  },
+  {
+   "path": "scripts/mutations/M0_control_pass.lean.txt",
+   "bytes": 187,
+   "sha256": "0ceff80d53c4fded848679e7fea214c8d050bd69a3d1cded83bba23362623f46"
+  },
+  {
+   "path": "scripts/mutations/M1_drop_premise.lean.txt",
+   "bytes": 146,
+   "sha256": "bea1aaee8c28087ff99325fdfe18477efb33c2ccf8fd18d81ab90681165c3d6a"
+  },
+  {
+   "path": "scripts/mutations/M2_weaken_conclusion.lean.txt",
+   "bytes": 181,
+   "sha256": "dc76c3e3b608b2a811a4493302c281a1b7d3c2d974867089141aeafeef08fff3"
+  },
+  {
+   "path": "scripts/mutations/M3_unproved_in_assert_list.lean.txt",
+   "bytes": 126,
+   "sha256": "38a4f228491b5e41ae55c80b8154c7dd09767f8a3c923427ccc03b58000fbe7f"
+  },
+  {
+   "path": "scripts/scan-tokens.sh",
+   "bytes": 582,
+   "sha256": "4be78c662831293fa7b2f602142aa6ecc604868af2cf0d14ab1dc16e739b08bc"
+  },
+  {
+   "path": "scripts/verify-online.sh",
+   "bytes": 1280,
+   "sha256": "5f53dc98afef984b841e010d1a8ce7a1bcfbc1e459d194732249104116c3539a"
+  },
+  {
+   "path": "SECURITY.md",
+   "bytes": 335,
+   "sha256": "3b51c234cf556981abb9ef5957afcaa8b673c4058d132cdd4c79267e4b65f113"
+  },
+  {
+   "path": "STATUS.md",
+   "bytes": 1633,
+   "sha256": "544a9d94b2cc01955bf52957b4774d7ee658108d4905d7e08ba6dd67cf6efdf0"
+  },
+  {
+   "path": "TaoShortBound/ECR.lean",
+   "bytes": 4658,
+   "sha256": "021e0b05ebf45c22817d95c69628ef930bf6694685dbdfa30c60d46ba1741912"
+  },
+  {
+   "path": "TaoShortBound/Tao_S547_filled.lean",
+   "bytes": 32631,
+   "sha256": "89a1320ccdeef08fd32c100c3e9303c326b91ad46d039cc4a05a69a0233b7f46"
+  },
+  {
+   "path": "TaoShortBound/Verification.lean",
+   "bytes": 4345,
+   "sha256": "00324e93269580e73c0658336d095f9413a1d281a9034fd26768a63f75177e7f"
+  },
+  {
+   "path": "TaoShortBound.lean",
+   "bytes": 96,
+   "sha256": "a536d8dec077d40e014476143ab3288f69dce0bd38fdcacdedf5a9d8488245b3"
+  },
+  {
+   "path": "third_party/formal-conjectures/LICENSE",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "third_party/formal-conjectures/README.md",
+   "bytes": 141,
+   "sha256": "4096f01108d9f230c38f8ba17b215bc1a944efadb70ab9971122f3987c941533"
+  }
+ ],
+ "lean_sources_identical_to_rc3": true,
+ "lean_sources_identical_to_rc4": true,
+ "title": "Lean 4 - Proof - Tao ShortBound to Global Regularity",
+ "lean_sources_identical_to_rc5": true
+}

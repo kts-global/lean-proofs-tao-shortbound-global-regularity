@@ -1,0 +1,296 @@
+@OpenObligations.Torus.Tao.mild_restrict : ∀ {s ν T t : ℝ} {u₀ : OpenObligations.Torus.Field}
+  {u : ℝ → OpenObligations.Torus.Field},
+  OpenObligations.Torus.MildSolution s ν T u₀ u → t ≤ T → OpenObligations.Torus.MildSolution s ν t u₀ u
+OpenObligations.Torus.Tao.shortBound_iff_allTimes : OpenObligations.Torus.Tao.ShortBound ↔
+  OpenObligations.Torus.Tao.ShortBoundAllTimes
+OpenObligations.Torus.Tao.viscosityScaling_holds : OpenObligations.Torus.Tao.ViscosityScaling
+OpenObligations.Torus.Tao.subcriticalBootstrapMono_imp : OpenObligations.Torus.Tao.SubcriticalBootstrapMono →
+  OpenObligations.Torus.Tao.SubcriticalBootstrap
+OpenObligations.Torus.Tao.h1_iterate : OpenObligations.Torus.Tao.DivFreePreserved →
+  OpenObligations.Torus.Tao.RealPreserved →
+    ∀ (G : ℝ → ℝ),
+      Monotone G →
+        (∀ (u₀ : OpenObligations.Torus.Field),
+            (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+              OpenObligations.Torus.DivFree u₀ →
+                OpenObligations.Torus.IsRealField u₀ →
+                  ∀ (T : ℝ),
+                    0 < T →
+                      T ≤ 1 →
+                        ∀ (u : ℝ → OpenObligations.Torus.Field),
+                          OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                            ∀ t ∈ Set.Icc 0 T,
+                              OpenObligations.Torus.hsNorm 1 (u t) ≤ G (OpenObligations.Torus.hsNorm 1 u₀)) →
+          ∀ (u₀ : OpenObligations.Torus.Field),
+            (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+              OpenObligations.Torus.DivFree u₀ →
+                OpenObligations.Torus.IsRealField u₀ →
+                  ∀ (Tstar : ENNReal) (u : ℝ → OpenObligations.Torus.Field),
+                    OpenObligations.Torus.IsMaximalMild 2 1 u₀ Tstar u →
+                      ∀ (n : ℕ) (t : ℝ),
+                        0 ≤ t →
+                          ENNReal.ofReal t < Tstar →
+                            t ≤ ↑n →
+                              OpenObligations.Torus.hsNorm 1 (u t) ≤
+                                (fun (x : ℝ) => Max.max (G x) x)^[n] (OpenObligations.Torus.hsNorm 1 u₀)
+OpenObligations.Torus.Tao.hsNormSq_nonneg' : ∀ (s : ℝ) (u : OpenObligations.Torus.Field),
+  0 ≤ OpenObligations.Torus.hsNormSq s u
+OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono : OpenObligations.Torus.Tao.DivFreePreserved →
+  OpenObligations.Torus.Tao.RealPreserved →
+    OpenObligations.Torus.Tao.SubcriticalBootstrapMono →
+      OpenObligations.Torus.Tao.ShortBound → OpenObligations.Torus.Tao.Qualitative
+@OpenObligations.Torus.Tao.modeSq_pos' : ∀ {k : OpenObligations.Torus.Mode}, k ≠ 0 → 0 < OpenObligations.Torus.modeSq k
+OpenObligations.Torus.Tao.leray_algebra : ∀ (a w : Fin 3 → ℂ) (m : ℂ),
+  m ≠ 0 → ∑ i : Fin 3, a i * a i = m → ∑ i : Fin 3, a i * (w i - (∑ j : Fin 3, a j * w j) / m * a i) = 0
+OpenObligations.Torus.Tao.leray_div : ∀ (k : OpenObligations.Torus.Mode) (w : OpenObligations.Torus.Vec),
+  ∑ i : Fin 3, ↑(k i) * OpenObligations.Torus.leray k w i = 0
+OpenObligations.Torus.Tao.leray_field_div : ∀ (w : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode),
+  ∑ i : Fin 3, ↑(k i) * OpenObligations.Torus.lerayField w k i = 0
+OpenObligations.Torus.Tao.sum_k_integral_zero : ∀ (k : OpenObligations.Torus.Mode) (F : ℝ → OpenObligations.Torus.Vec),
+  (∀ (τ : ℝ), ∑ i : Fin 3, ↑(k i) * F τ i = 0) → ∀ (a b : ℝ), ∑ i : Fin 3, ↑(k i) * (∫ (τ : ℝ) in a..b, F τ) i = 0
+OpenObligations.Torus.Tao.divFreePreserved_holds : OpenObligations.Torus.Tao.DivFreePreserved
+OpenObligations.Torus.Tao.modeSq_neg : ∀ (k : OpenObligations.Torus.Mode),
+  OpenObligations.Torus.modeSq (-k) = OpenObligations.Torus.modeSq k
+OpenObligations.Torus.Tao.weight_neg : ∀ (s : ℝ) (k : OpenObligations.Torus.Mode),
+  OpenObligations.Torus.weight s (-k) = OpenObligations.Torus.weight s k
+OpenObligations.Torus.Tao.heatMult_neg : ∀ (ν t : ℝ) (k : OpenObligations.Torus.Mode),
+  OpenObligations.Torus.heatMult ν t (-k) = OpenObligations.Torus.heatMult ν t k
+OpenObligations.Torus.Tao.conjFlip_conjFlip : ∀ (v : OpenObligations.Torus.Field),
+  OpenObligations.Torus.Tao.conjFlip (OpenObligations.Torus.Tao.conjFlip v) = v
+OpenObligations.Torus.Tao.conjFlip_sub : ∀ (v w : OpenObligations.Torus.Field),
+  OpenObligations.Torus.Tao.conjFlip (v - w) =
+    OpenObligations.Torus.Tao.conjFlip v - OpenObligations.Torus.Tao.conjFlip w
+OpenObligations.Torus.Tao.hsNormSqS_flip : ∀ (s : ℝ) (f : OpenObligations.Torus.Mode → ℂ),
+  (OpenObligations.Torus.hsNormSqS s fun (k : OpenObligations.Torus.Mode) => Star.star (f (-k))) =
+    OpenObligations.Torus.hsNormSqS s f
+@OpenObligations.Torus.Tao.inHsS_flip : ∀ {s : ℝ} {f : OpenObligations.Torus.Mode → ℂ},
+  OpenObligations.Torus.InHsS s f →
+    OpenObligations.Torus.InHsS s fun (k : OpenObligations.Torus.Mode) => Star.star (f (-k))
+@OpenObligations.Torus.Tao.inHs_flip : ∀ {s : ℝ} {u : OpenObligations.Torus.Field},
+  OpenObligations.Torus.InHs s u → OpenObligations.Torus.InHs s (OpenObligations.Torus.Tao.conjFlip u)
+OpenObligations.Torus.Tao.hsNormSq_flip : ∀ (s : ℝ) (u : OpenObligations.Torus.Field),
+  OpenObligations.Torus.hsNormSq s (OpenObligations.Torus.Tao.conjFlip u) = OpenObligations.Torus.hsNormSq s u
+OpenObligations.Torus.Tao.leray_flip : ∀ (k : OpenObligations.Torus.Mode) (x : OpenObligations.Torus.Vec) (a : Fin 3),
+  OpenObligations.Torus.leray k (fun (b : Fin 3) => Star.star (x b)) a =
+    Star.star (OpenObligations.Torus.leray (-k) x a)
+OpenObligations.Torus.Tao.tsum_flip_aux : ∀ (c : ℂ) (F H : OpenObligations.Torus.Mode → ℂ),
+  (∀ (j : OpenObligations.Torus.Mode), F (-j) = -(starRingEnd ℂ) (H j)) →
+    c * ∑' (j : OpenObligations.Torus.Mode), F j = -c * ∑' (j : OpenObligations.Torus.Mode), (starRingEnd ℂ) (H j)
+OpenObligations.Torus.Tao.flip_term_algebra : ∀ (x : Fin 3 → ℂ) (p q : Fin 3 → ℤ) (y : ℂ),
+  (∑ i : Fin 3, (starRingEnd ℂ) (x i) * (↑(p i) + ↑(q i))) * (starRingEnd ℂ) y =
+    -(starRingEnd ℂ) ((∑ i : Fin 3, x i * (-↑(p i) - ↑(q i))) * y)
+OpenObligations.Torus.Tao.nonlin_flip : ∀ (u : OpenObligations.Torus.Field),
+  OpenObligations.Torus.nonlin (OpenObligations.Torus.Tao.conjFlip u) =
+    OpenObligations.Torus.Tao.conjFlip (OpenObligations.Torus.nonlin u)
+OpenObligations.Torus.Tao.conjV_apply : ∀ (v : OpenObligations.Torus.Vec),
+  OpenObligations.Torus.Tao.conjV v = fun (i : Fin 3) => Star.star (v i)
+OpenObligations.Torus.Tao.conj_integral : ∀ (F : ℝ → OpenObligations.Torus.Vec) (a b : ℝ),
+  (fun (i : Fin 3) => Star.star ((∫ (τ : ℝ) in a..b, F τ) i)) = ∫ (τ : ℝ) in a..b, fun (i : Fin 3) => Star.star (F τ i)
+OpenObligations.Torus.Tao.flip_integrand : ∀ (ν tt : ℝ) (k : OpenObligations.Torus.Mode)
+  (x : OpenObligations.Torus.Field) (i : Fin 3),
+  Star.star
+      (↑(OpenObligations.Torus.heatMult ν tt (-k)) *
+        OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin x) (-k) i) =
+    ↑(OpenObligations.Torus.heatMult ν tt k) *
+      OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin (OpenObligations.Torus.Tao.conjFlip x)) k i
+@OpenObligations.Torus.Tao.flip_mild : ∀ {s ν T : ℝ} {u₀ : OpenObligations.Torus.Field}
+  {u : ℝ → OpenObligations.Torus.Field},
+  OpenObligations.Torus.MildSolution s ν T u₀ u →
+    OpenObligations.Torus.IsRealField u₀ →
+      OpenObligations.Torus.MildSolution s ν T u₀ fun (t : ℝ) => OpenObligations.Torus.Tao.conjFlip (u t)
+OpenObligations.Torus.Tao.realPreserved_holds : OpenObligations.Torus.Tao.RealPreserved
+@OpenObligations.Torus.Tao.bootPhi_mono : ∀ {c0 : ℝ},
+  0 < c0 → ∀ (M r : ℝ), Monotone fun (T : ℝ) => OpenObligations.Torus.Tao.BootPhi c0 T M r
+OpenObligations.Torus.Tao.bootPhi_bound : ∃ (c0 : ℝ),
+  0 < c0 ∧
+    ∀ (u₀ : OpenObligations.Torus.Field),
+      (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+        OpenObligations.Torus.DivFree u₀ →
+          OpenObligations.Torus.IsRealField u₀ →
+            ∀ (T : ℝ),
+              0 ≤ T →
+                ∀ (u : ℝ → OpenObligations.Torus.Field),
+                  OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                    ∀ (M : ℝ),
+                      (∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ M) →
+                        ∀ t ∈ Set.Icc 0 T,
+                          OpenObligations.Torus.hsNorm 2 (u t) ≤
+                            OpenObligations.Torus.Tao.BootPhi c0 T M (OpenObligations.Torus.hsNorm 2 u₀)
+OpenObligations.Torus.Tao.subcriticalBootstrapMono_holds : OpenObligations.Torus.Tao.SubcriticalBootstrapMono
+OpenObligations.Torus.Tao.qualitative_of_shortBound : OpenObligations.Torus.Tao.ShortBound →
+  OpenObligations.Torus.Tao.Qualitative
+OpenObligations.Torus.Tao.core_global_of_shortBound : OpenObligations.Torus.Tao.ShortBound →
+  OpenObligations.Torus.GlobalRegularityTorus
+def OpenObligations.Torus.Tao.Qualitative : Prop :=
+∀ (u₀ : OpenObligations.Torus.Field),
+  (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+    OpenObligations.Torus.DivFree u₀ →
+      OpenObligations.Torus.IsRealField u₀ →
+        ∃ (u : ℝ → OpenObligations.Torus.Field), ∀ (T : ℝ), 0 ≤ T → OpenObligations.Torus.MildSolution 2 1 T u₀ u
+def OpenObligations.Torus.Tao.ShortBound : Prop :=
+∃ (G : ℝ → ℝ),
+  Monotone G ∧
+    ∀ (u₀ : OpenObligations.Torus.Field),
+      (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+        OpenObligations.Torus.DivFree u₀ →
+          OpenObligations.Torus.IsRealField u₀ →
+            ∀ (T : ℝ),
+              0 < T →
+                T ≤ 1 →
+                  ∀ (u : ℝ → OpenObligations.Torus.Field),
+                    OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                      OpenObligations.Torus.hsNorm 1 (u T) ≤ G (OpenObligations.Torus.hsNorm 1 u₀)
+def OpenObligations.Torus.Tao.ShortBoundAllTimes : Prop :=
+∃ (G : ℝ → ℝ),
+  Monotone G ∧
+    ∀ (u₀ : OpenObligations.Torus.Field),
+      (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+        OpenObligations.Torus.DivFree u₀ →
+          OpenObligations.Torus.IsRealField u₀ →
+            ∀ (T : ℝ),
+              0 < T →
+                T ≤ 1 →
+                  ∀ (u : ℝ → OpenObligations.Torus.Field),
+                    OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                      ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ G (OpenObligations.Torus.hsNorm 1 u₀)
+def OpenObligations.Torus.Tao.ViscosityScaling : Prop :=
+∀ (ν : ℝ),
+  0 < ν →
+    ∀ (w₀ : OpenObligations.Torus.Field) (w : ℝ → OpenObligations.Torus.Field) (T' : ℝ),
+      OpenObligations.Torus.MildSolution 2 1 (ν * T') w₀ w →
+        OpenObligations.Torus.MildSolution 2 ν T' (fun (k : OpenObligations.Torus.Mode) (a : Fin 3) => ↑ν * w₀ k a)
+          fun (t : ℝ) (k : OpenObligations.Torus.Mode) (a : Fin 3) => ↑ν * w (ν * t) k a
+def OpenObligations.Torus.Tao.SubcriticalBootstrap : Prop :=
+∃ (Φ : ℝ → ℝ → ℝ → ℝ),
+  ∀ (u₀ : OpenObligations.Torus.Field),
+    (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+      OpenObligations.Torus.DivFree u₀ →
+        OpenObligations.Torus.IsRealField u₀ →
+          ∀ (T : ℝ),
+            0 ≤ T →
+              ∀ (u : ℝ → OpenObligations.Torus.Field),
+                OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                  ∀ (M : ℝ),
+                    (∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ M) →
+                      ∀ t ∈ Set.Icc 0 T,
+                        OpenObligations.Torus.hsNorm 2 (u t) ≤ Φ T M (OpenObligations.Torus.hsNorm 2 u₀)
+def OpenObligations.Torus.Tao.SubcriticalBootstrapMono : Prop :=
+∃ (Φ : ℝ → ℝ → ℝ → ℝ),
+  (∀ (M N : ℝ), Monotone fun (T : ℝ) => Φ T M N) ∧
+    ∀ (u₀ : OpenObligations.Torus.Field),
+      (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+        OpenObligations.Torus.DivFree u₀ →
+          OpenObligations.Torus.IsRealField u₀ →
+            ∀ (T : ℝ),
+              0 ≤ T →
+                ∀ (u : ℝ → OpenObligations.Torus.Field),
+                  OpenObligations.Torus.MildSolution 2 1 T u₀ u →
+                    ∀ (M : ℝ),
+                      (∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ M) →
+                        ∀ t ∈ Set.Icc 0 T,
+                          OpenObligations.Torus.hsNorm 2 (u t) ≤ Φ T M (OpenObligations.Torus.hsNorm 2 u₀)
+def OpenObligations.Torus.Tao.DivFreePreserved : Prop :=
+∀ (s ν T : ℝ) (u₀ : OpenObligations.Torus.Field) (u : ℝ → OpenObligations.Torus.Field),
+  OpenObligations.Torus.MildSolution s ν T u₀ u →
+    OpenObligations.Torus.DivFree u₀ → ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.DivFree (u t)
+def OpenObligations.Torus.Tao.RealPreserved : Prop :=
+∀ (s ν T : ℝ) (u₀ : OpenObligations.Torus.Field) (u : ℝ → OpenObligations.Torus.Field),
+  3 / 2 < s →
+    0 < ν →
+      OpenObligations.Torus.MildSolution s ν T u₀ u →
+        OpenObligations.Torus.IsRealField u₀ → ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.IsRealField (u t)
+def OpenObligations.Torus.Tao.conjFlip : OpenObligations.Torus.Field → OpenObligations.Torus.Field :=
+fun (v : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode) (a : Fin 3) => Star.star (v (-k) a)
+def OpenObligations.Torus.Tao.conjV : OpenObligations.Torus.Vec →L[ℝ] OpenObligations.Torus.Vec :=
+ContinuousLinearMap.pi fun (i : Fin 3) => ↑Complex.conjCLE ∘SL ContinuousLinearMap.proj i
+def OpenObligations.Torus.Tao.BootPhi : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun (c0 T M r : ℝ) => |r| * 2 ^ ⌈T / Min.min 1 (1 / (1 + 2 * c0 * |M|)) ^ 16⌉₊
+@[reducible] def OpenObligations.Torus.Mode : Type :=
+Fin 3 → ℤ
+@[reducible] def OpenObligations.Torus.Vec : Type :=
+Fin 3 → ℂ
+@[reducible] def OpenObligations.Torus.Field : Type :=
+OpenObligations.Torus.Mode → OpenObligations.Torus.Vec
+def OpenObligations.Torus.modeSq : OpenObligations.Torus.Mode → ℝ :=
+fun (k : OpenObligations.Torus.Mode) => ∑ i : Fin 3, ↑(k i) ^ 2
+def OpenObligations.Torus.waveSq : OpenObligations.Torus.Mode → ℝ :=
+fun (k : OpenObligations.Torus.Mode) => 4 * Real.pi ^ 2 * OpenObligations.Torus.modeSq k
+def OpenObligations.Torus.weight : ℝ → OpenObligations.Torus.Mode → ℝ :=
+fun (s : ℝ) (k : OpenObligations.Torus.Mode) => (1 + OpenObligations.Torus.modeSq k) ^ (s / 2)
+def OpenObligations.Torus.InHsS : ℝ → (OpenObligations.Torus.Mode → ℂ) → Prop :=
+fun (s : ℝ) (f : OpenObligations.Torus.Mode → ℂ) =>
+  Summable fun (k : OpenObligations.Torus.Mode) => OpenObligations.Torus.weight s k ^ 2 * ‖f k‖ ^ 2
+def OpenObligations.Torus.hsNormSqS : ℝ → (OpenObligations.Torus.Mode → ℂ) → ℝ :=
+fun (s : ℝ) (f : OpenObligations.Torus.Mode → ℂ) =>
+  ∑' (k : OpenObligations.Torus.Mode), OpenObligations.Torus.weight s k ^ 2 * ‖f k‖ ^ 2
+def OpenObligations.Torus.hsNormS : ℝ → (OpenObligations.Torus.Mode → ℂ) → ℝ :=
+fun (s : ℝ) (f : OpenObligations.Torus.Mode → ℂ) => √(OpenObligations.Torus.hsNormSqS s f)
+def OpenObligations.Torus.InHs : ℝ → OpenObligations.Torus.Field → Prop :=
+fun (s : ℝ) (u : OpenObligations.Torus.Field) =>
+  ∀ (i : Fin 3), OpenObligations.Torus.InHsS s fun (k : OpenObligations.Torus.Mode) => u k i
+def OpenObligations.Torus.hsNormSq : ℝ → OpenObligations.Torus.Field → ℝ :=
+fun (s : ℝ) (u : OpenObligations.Torus.Field) =>
+  ∑ i : Fin 3, OpenObligations.Torus.hsNormSqS s fun (k : OpenObligations.Torus.Mode) => u k i
+def OpenObligations.Torus.hsNorm : ℝ → OpenObligations.Torus.Field → ℝ :=
+fun (s : ℝ) (u : OpenObligations.Torus.Field) => √(OpenObligations.Torus.hsNormSq s u)
+def OpenObligations.Torus.DivFree : OpenObligations.Torus.Field → Prop :=
+fun (u : OpenObligations.Torus.Field) => ∀ (k : OpenObligations.Torus.Mode), ∑ i : Fin 3, ↑(k i) * u k i = 0
+def OpenObligations.Torus.IsRealField : OpenObligations.Torus.Field → Prop :=
+fun (u : OpenObligations.Torus.Field) => ∀ (k : OpenObligations.Torus.Mode) (i : Fin 3), u (-k) i = Star.star (u k i)
+def OpenObligations.Torus.conv : (OpenObligations.Torus.Mode → ℂ) →
+  (OpenObligations.Torus.Mode → ℂ) → OpenObligations.Torus.Mode → ℂ :=
+fun (f g : OpenObligations.Torus.Mode → ℂ) (k : OpenObligations.Torus.Mode) =>
+  ∑' (j : OpenObligations.Torus.Mode), f j * g (k - j)
+def OpenObligations.Torus.leray : OpenObligations.Torus.Mode → OpenObligations.Torus.Vec → OpenObligations.Torus.Vec :=
+fun (k : OpenObligations.Torus.Mode) (w : OpenObligations.Torus.Vec) =>
+  if k = 0 then 0 else fun (a : Fin 3) => w a - (∑ i : Fin 3, ↑(k i) * w i) / ↑(OpenObligations.Torus.modeSq k) * ↑(k a)
+def OpenObligations.Torus.lerayField : OpenObligations.Torus.Field → OpenObligations.Torus.Field :=
+fun (u : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode) => OpenObligations.Torus.leray k (u k)
+def OpenObligations.Torus.heatMult : ℝ → ℝ → OpenObligations.Torus.Mode → ℝ :=
+fun (ν t : ℝ) (k : OpenObligations.Torus.Mode) => Real.exp (-(ν * OpenObligations.Torus.waveSq k * t))
+def OpenObligations.Torus.heat : ℝ → ℝ → OpenObligations.Torus.Field → OpenObligations.Torus.Field :=
+fun (ν t : ℝ) (u : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode) (a : Fin 3) =>
+  ↑(OpenObligations.Torus.heatMult ν t k) * u k a
+def OpenObligations.Torus.nonlin : OpenObligations.Torus.Field → OpenObligations.Torus.Field :=
+fun (u : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode) (a : Fin 3) =>
+  2 * ↑Real.pi * Complex.I * ∑' (j : OpenObligations.Torus.Mode), (∑ i : Fin 3, u j i * ↑((k - j) i)) * u (k - j) a
+structure OpenObligations.Torus.MildSolution (s ν T : ℝ) (u₀ : OpenObligations.Torus.Field)
+  (u : ℝ → OpenObligations.Torus.Field) : Prop
+number of parameters: 5
+fields:
+  OpenObligations.Torus.MildSolution.initial : u 0 = u₀
+  OpenObligations.Torus.MildSolution.inHs : ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.InHs s (u t)
+  OpenObligations.Torus.MildSolution.continuous : ∀ t ∈ Set.Icc 0 T,
+      ∀ ε > 0, ∃ δ > 0, ∀ t' ∈ Set.Icc 0 T, |t' - t| < δ → OpenObligations.Torus.hsNormSq s (u t' - u t) < ε
+  OpenObligations.Torus.MildSolution.duhamel : ∀ t ∈ Set.Icc 0 T,
+      ∀ (k : OpenObligations.Torus.Mode),
+        u t k =
+          (fun (a : Fin 3) => ↑(OpenObligations.Torus.heatMult ν t k) * u₀ k a) -
+            ∫ (τ : ℝ) in 0..t, fun (a : Fin 3) =>
+              ↑(OpenObligations.Torus.heatMult ν (t - τ) k) *
+                OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin (u τ)) k a
+constructor:
+  OpenObligations.Torus.MildSolution.mk {s ν T : ℝ} {u₀ : OpenObligations.Torus.Field}
+    {u : ℝ → OpenObligations.Torus.Field} (initial : u 0 = u₀)
+    (inHs : ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.InHs s (u t))
+    (continuous :
+      ∀ t ∈ Set.Icc 0 T,
+        ∀ ε > 0, ∃ δ > 0, ∀ t' ∈ Set.Icc 0 T, |t' - t| < δ → OpenObligations.Torus.hsNormSq s (u t' - u t) < ε)
+    (duhamel :
+      ∀ t ∈ Set.Icc 0 T,
+        ∀ (k : OpenObligations.Torus.Mode),
+          u t k =
+            (fun (a : Fin 3) => ↑(OpenObligations.Torus.heatMult ν t k) * u₀ k a) -
+              ∫ (τ : ℝ) in 0..t, fun (a : Fin 3) =>
+                ↑(OpenObligations.Torus.heatMult ν (t - τ) k) *
+                  OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin (u τ)) k a) :
+    OpenObligations.Torus.MildSolution s ν T u₀ u
+def OpenObligations.Torus.GlobalRegularityTorus : Prop :=
+∀ (ν : ℝ),
+  0 < ν →
+    ∀ (u₀ : OpenObligations.Torus.Field),
+      (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) →
+        OpenObligations.Torus.DivFree u₀ →
+          u₀ 0 = 0 →
+            OpenObligations.Torus.IsRealField u₀ →
+              ∃ (u : ℝ → OpenObligations.Torus.Field), ∀ (T : ℝ), 0 ≤ T → OpenObligations.Torus.MildSolution 2 ν T u₀ u

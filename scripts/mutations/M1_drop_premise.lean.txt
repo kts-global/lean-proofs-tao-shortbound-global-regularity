@@ -1,0 +1,2 @@
+import TaoShortBound.Tao_S547_filled
+example : OpenObligations.Torus.GlobalRegularityTorus := OpenObligations.Torus.Tao.core_global_of_shortBound

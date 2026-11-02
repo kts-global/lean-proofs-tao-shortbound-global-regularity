@@ -1,0 +1,6 @@
+.lake/
+build/
+*.olean
+*.ilean
+verification.out
+build.log

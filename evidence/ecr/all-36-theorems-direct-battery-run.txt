@@ -1,0 +1,400 @@
+BATTERY|decl|OpenObligations.Torus.Tao.mild_restrict|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=13
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=8
+BATTERY|mutant|S_drop_6|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_7|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.shortBound_iff_allTimes|role=BRIDGE
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=PINNED|required=[OpenObligations.Torus.MildSolution]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=95
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.viscosityScaling_holds|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=30
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.subcriticalBootstrapMono_imp|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[TaoShortBound.Tao_S547_filled, OpenObligations.Torus.Core]|closure_size=92
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|mutant|P_contra|polarity|expected=PROVE|proved=true|ok=true|contrapositive built from the actual proof, type-checked
+BATTERY|mutant|P_converse|polarity|expected=FAIL|proved=false|ok=true|bounded closer with the theorem in context
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.h1_iterate|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=105
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=17
+BATTERY|boundary|param=t|endpoint=0|relation=le|verdict=ADMITS
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_1|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_3|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_4|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_6|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_7|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_8|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_11|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_14|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_15|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_16|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.hsNormSq_nonneg'|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=54
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono|role=BRIDGE
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=PINNED|required=[OpenObligations.Torus.MildSolution]|project_modules=[TaoShortBound.Tao_S547_filled, OpenObligations.Torus.Core]|closure_size=98
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=4
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_1|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_2|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_3|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|mutant|P_contra|polarity|expected=PROVE|proved=true|ok=true|contrapositive built from the actual proof, type-checked
+BATTERY|mutant|P_converse|polarity|expected=FAIL|proved=false|ok=true|bounded closer with the theorem in context
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.modeSq_pos'|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=28
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_drop_1|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.leray_algebra|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[]|closure_size=23
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=5
+BATTERY|mutant|S_drop_3|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_4|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.leray_div|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=45
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.leray_field_div|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=47
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.sum_k_integral_zero|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=37
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=5
+BATTERY|mutant|S_drop_2|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.divFreePreserved_holds|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=31
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.modeSq_neg|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=23
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.weight_neg|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=39
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.heatMult_neg|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=38
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=3
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.conjFlip_conjFlip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=25
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.conjFlip_sub|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=29
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.hsNormSqS_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=62
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.inHsS_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=61
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=3
+BATTERY|mutant|S_drop_2|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.inHs_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=65
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=3
+BATTERY|mutant|S_drop_2|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.hsNormSq_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=66
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=2
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.leray_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=59
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=3
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.tsum_flip_aux|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=33
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=4
+BATTERY|mutant|S_drop_3|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.flip_term_algebra|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[]|closure_size=32
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=4
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.nonlin_flip|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=58
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.conjV_apply|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=57
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.conj_integral|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core]|closure_size=36
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=3
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.flip_integrand|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=90
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=5
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.flip_mild|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=28
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=7
+BATTERY|mutant|S_drop_5|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_drop_6|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.realPreserved_holds|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=49
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.bootPhi_mono|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[TaoShortBound.Tao_S547_filled]|closure_size=45
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=4
+BATTERY|boundary|param=c0|endpoint=0|relation=lt|verdict=REFUSES
+BATTERY|mutant|S_drop_1|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.bootPhi_bound|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=106
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.subcriticalBootstrapMono_holds|role=LEMMA
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=NOT_REQUIRED|required=[]|project_modules=[TaoShortBound.Tao_S547_filled, OpenObligations.Torus.Core]|closure_size=91
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=0
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.qualitative_of_shortBound|role=BRIDGE
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=PINNED|required=[OpenObligations.Torus.MildSolution]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=90
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|mutant|P_contra|polarity|expected=PROVE|proved=true|ok=true|contrapositive built from the actual proof, type-checked
+BATTERY|mutant|P_converse|polarity|expected=FAIL|proved=false|ok=true|bounded closer with the theorem in context
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+BATTERY|decl|OpenObligations.Torus.Tao.core_global_of_shortBound|role=TARGET
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=PINNED|required=[OpenObligations.Torus.GlobalRegularityTorus]|project_modules=[OpenObligations.Torus.Core, TaoShortBound.Tao_S547_filled]|closure_size=94
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|mutant|P_contra|polarity|expected=PROVE|proved=true|ok=true|contrapositive built from the actual proof, type-checked
+BATTERY|mutant|P_converse|polarity|expected=FAIL|proved=false|ok=true|bounded closer with the theorem in context
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END

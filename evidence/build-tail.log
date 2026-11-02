@@ -1,0 +1,11 @@
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.zero_mild depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.const_not_mild depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.d0_ne_zero depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.d0_inHs depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.d0_divfree depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.d0_real depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.d0_mean_zero depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.data_class_nontrivial depends only on [propext, Classical.choice, Quot.sound]
+info: TaoShortBound/ECR.lean:114:0: AXIOM-POLICY OK: ECR.shortBound_constrains_witness depends only on [propext, Classical.choice, Quot.sound]
+✔ [8958/8959] Built TaoShortBound (4.7s)
+Build completed successfully (8959 jobs).

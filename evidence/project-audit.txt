@@ -1,0 +1,6 @@
+ECR-AUDIT project constants 544 | theorems 384 | defs 127 | inductives 11
+ECR-AUDIT root namespaces of project constants: [OpenObligations, NavierStokes, S447NS, _private]
+ECR-AUDIT union of axioms over every project theorem: [Quot.sound, Classical.choice, propext]
+ECR-AUDIT theorems depending on sorryAx: []
+ECR-AUDIT axiom declarations: [] | opaque declarations: [] | unsafe or partial: [] | implemented_by: [] | extern: []
+EXIT=0

@@ -1,0 +1,28 @@
+{
+  "kind": "DECLARATION_CHECK_RESULT",
+  "job_id": "dc.r113-tao-core-global-of-shortbound",
+  "requested_declaration": "OpenObligations.Torus.Tao.core_global_of_shortBound",
+  "checked_declaration": "OpenObligations.Torus.Tao.core_global_of_shortBound",
+  "elaborated_type_or_context": "'OpenObligations.Torus.Tao.core_global_of_shortBound' depends on axioms: [propext, Classical.choice, Quot.sound] BATTERY|decl|OpenObligations.Torus.Tao.core_global_of_shortBound|role=TARGET Tao.core_global_of_shortBound : Tao.ShortBound \u2192 GlobalRegularityTorus 'OpenObligations.Torus.Tao.core_global_of_shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms_as_printed": "'OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono' depends on axioms: [propext,  Classical.choice,  Quot.sound] <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:235:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:244:22: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead  Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`). <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:244:22: warning: This simp argument is unused:   ContinuousLinearMap.sum_apply  Hint: Omit it from the simp argument list.   [apply] simp [\u03a6]  Note: This linter can be disabled with `set_option linter.unusedSimpArgs false` 'OpenObligations.Torus.Tao.divFreePreserved_holds' depends on axioms: [propext, Classical.choice, Quot.sound] <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:309:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:309:33: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:310:22: warning: This simp argument is unused:   star_sub  Hint: Omit it from the simp argument list.   [apply] simp [modeSq_neg, star_mul', star_sum, Finset.sum_neg_distrib, neg_mul, mul_neg, Complex.star_def]  Note: This linter can be disabled with `set_option linter.unusedSimpArgs false` <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:310:95: warning: This simp argument is unused:   Complex.star_def  Hint: Omit it from the simp argument list.   [apply] simp [modeSq_neg, star_sub, star_mul', star_sum, Finset.sum_neg_distrib, neg_mul, mul_neg]  Note: This linter can be disabled with `set_option linter.unusedSimpArgs false` <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:377:8: warning: This simp argument is unused:   Complex.star_def  Hint: Omit it from the simp argument list.   [apply] simp [Complex.conj_ofReal]  Note: This linter can be disabled with `set_option linter.unusedSimpArgs false` <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:414:10: warning: This simp argument is unused:   Complex.star_def  Hint: Omit it from the simp argument list.   [apply] simp [Complex.conj_ofReal]  Note: This linter can be disabled with `set_option linter.unusedSimpArgs false` 'OpenObligations.Torus.Tao.realPreserved_holds' depends on axioms: [propext, Classical.choice, Quot.sound] 'OpenObligations.Torus.Tao.hsNormSq_flip' depends on axioms: [propext, Classical.choice, Quot.sound] 'OpenObligations.Torus.Tao.leray_flip' depends on axioms: [propext, Classica [page 1/2; full: <HOME>/chaos_node/spool/logs/dc.r113-tao-core-global-of-shortbound_dc_axioms.txt]",
+  "outcome": "ACCEPTED",
+  "stdout_file": "<HOME>/chaos_node/spool/logs/dc.r113-tao-core-global-of-shortbound_dc_stdout.txt",
+  "stderr_file": "<HOME>/chaos_node/spool/logs/dc.r113-tao-core-global-of-shortbound_dc_stderr.txt",
+  "rc": 0,
+  "toolchain_used": "leanprover/lean4:v4.34.1",
+  "lean_version_output": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "tree_read_back": "<HOME>/chaos_ns_r2_S523/tree",
+  "dependency_state": {
+    "manifest_kcoord_before": "k:lake-manifest.json|3841|1791525495",
+    "manifest_kcoord_after": "k:lake-manifest.json|3841|1791525495",
+    "lake_update_executed": false,
+    "note": "dependency state from the local project's resolved state; no git ids"
+  },
+  "source_kcoord": "k:source.lean|43550|1793616535",
+  "source_courtesy_readback": "<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/source.lean",
+  "workspace": "fresh",
+  "command_executed": "lake env lean <HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean",
+  "working_directory": "<HOME>/chaos_ns_r2_S523/tree",
+  "elapsed_s": 13.0,
+  "node_identity_kcoord": "k:NODE_IDENTITY.json.kid|493|1791568880"
+}

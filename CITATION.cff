@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it and the paper it formalizes part of."
+title: "Lean 4 - Proof - Tao ShortBound to Global Regularity"
+repository-code: "https://github.com/kts-global/lean-proofs-tao-shortbound-global-regularity"
+type: software
+authors:
+  - family-names: "Jacobs"
+    given-names: "Tim"
+    affiliation: "KTS Global"
+version: "0.1.0"
+license: Apache-2.0
+abstract: "Lean 4.34.1 formalization of the implication ShortBound -> GlobalRegularityTorus for a local mild-solution formalization of the periodic Navier-Stokes system, with its exact import closure, pinned dependencies and an axiom/statement verification module. The premise ShortBound is open and is not claimed. Release candidate; not independently reviewed; no unproved declaration in the shipped closure; mild solutions."
+keywords:
+  - Lean 4
+  - Navier-Stokes
+  - formal verification
+references:
+  - type: article
+    title: "A quantitative formulation of the global regularity problem for the periodic Navier-Stokes equation"
+    authors:
+      - family-names: "Tao"
+        given-names: "Terence"
+    journal: "Dynamics of PDE"
+    volume: 4
+    year: 2007
+    start: 293
+    end: 302
+    doi: "10.48550/arXiv.0710.1604"

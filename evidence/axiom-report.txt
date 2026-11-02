@@ -1,0 +1,60 @@
+# AXIOM-POLICY OK lines from scripts/verify-online.sh (Verification: 47 Tao declarations; ECR: 11 checks), builder's node.
+
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.Qualitative depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.ShortBound depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.ShortBoundAllTimes depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.mild_restrict depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.shortBound_iff_allTimes depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.ViscosityScaling depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.viscosityScaling_holds depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.SubcriticalBootstrap depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.SubcriticalBootstrapMono depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.subcriticalBootstrapMono_imp depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.DivFreePreserved depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.RealPreserved depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.h1_iterate depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.hsNormSq_nonneg' depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.modeSq_pos' depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.leray_algebra depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.leray_div depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.leray_field_div depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.sum_k_integral_zero depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.divFreePreserved_holds depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conjFlip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.modeSq_neg depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.weight_neg depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.heatMult_neg depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conjFlip_conjFlip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conjFlip_sub depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.hsNormSqS_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.inHsS_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.inHs_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.hsNormSq_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.leray_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.tsum_flip_aux depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.flip_term_algebra depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.nonlin_flip depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conjV depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conjV_apply depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.conj_integral depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.flip_integrand depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.flip_mild depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.realPreserved_holds depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.BootPhi depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.bootPhi_mono depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.bootPhi_bound depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.subcriticalBootstrapMono_holds depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.qualitative_of_shortBound depends only on [propext,
+AXIOM-POLICY OK: OpenObligations.Torus.Tao.core_global_of_shortBound depends only on [propext,
+AXIOM-POLICY OK: ECR.nonlin_zero depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.lerayField_zero depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.zero_mild depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.const_not_mild depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.d0_ne_zero depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.d0_inHs depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.d0_divfree depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.d0_real depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.d0_mean_zero depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.data_class_nontrivial depends only on [propext, Classical.choice, Quot.sound]
+AXIOM-POLICY OK: ECR.shortBound_constrains_witness depends only on [propext, Classical.choice, Quot.sound]

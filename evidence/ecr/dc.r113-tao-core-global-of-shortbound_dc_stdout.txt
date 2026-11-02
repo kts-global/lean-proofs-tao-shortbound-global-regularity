@@ -1,0 +1,95 @@
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:144:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:170:24: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:170:47: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:235:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:244:22: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:244:22: warning: This simp argument is unused:
+  ContinuousLinearMap.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Φ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OpenObligations.Torus.Tao.divFreePreserved_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:309:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:309:33: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:310:22: warning: This simp argument is unused:
+  star_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [modeSq_neg, star_mul', star_sum, Finset.sum_neg_distrib, neg_mul, mul_neg, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:310:95: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [modeSq_neg, star_sub, star_mul', star_sum, Finset.sum_neg_distrib, neg_mul, mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:377:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.conj_ofReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:414:10: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.conj_ofReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OpenObligations.Torus.Tao.realPreserved_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.hsNormSq_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.leray_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+<HOME>/chaos_node/workspace/dc.r113-tao-core-global-of-shortbound/probe.lean:485:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'OpenObligations.Torus.Tao.bootPhi_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.subcriticalBootstrapMono_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.core_global_of_shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.mild_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.viscosityScaling_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenObligations.Torus.Tao.shortBound_iff_allTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+BATTERY|decl|OpenObligations.Torus.Tao.core_global_of_shortBound|role=TARGET
+BATTERY|axioms|[propext, Classical.choice, Quot.sound]|standard_only=true
+BATTERY|pin|verdict=PINNED|required=[OpenObligations.Torus.GlobalRegularityTorus]|project_modules=[OpenObligations.Torus.Core]|closure_size=94
+BATTERY|vacuity|conclusion_defeq_hypothesis=false|conclusion_True=false|hypothesis_False=false|binders=1
+BATTERY|mutant|S_drop_0|strengthening|expected=FAIL|proved=false|ok=true|the proof term uses this hypothesis
+BATTERY|mutant|S_false|strengthening|expected=FAIL|proved=false|ok=true|bounded closer (assumption/tauto/aesop) with the theorem in context
+BATTERY|mutant|W_extra|weakening|expected=PROVE|proved=true|ok=true|term built from the actual proof and type-checked
+BATTERY|mutant|W_disj|weakening|expected=PROVE|proved=true|ok=true|Or.inl of the actual proof, type-checked
+BATTERY|mutant|P_contra|polarity|expected=PROVE|proved=true|ok=true|contrapositive built from the actual proof, type-checked
+BATTERY|mutant|P_converse|polarity|expected=FAIL|proved=false|ok=true|bounded closer with the theorem in context
+BATTERY|constrained|all_mutants_as_expected=true
+BATTERY|dimensional|UNDEFINED
+BATTERY|END
+Tao.core_global_of_shortBound : Tao.ShortBound → GlobalRegularityTorus
+'OpenObligations.Torus.Tao.core_global_of_shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,986 @@
+{
+ "package": "lean-proofs-tao-shortbound-global-regularity",
+ "version": "0.1.0",
+ "status": "release candidate rc3 for tag v0.1.0; not independently reviewed",
+ "lean_toolchain": "leanprover/lean4:v4.34.1",
+ "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+ "scope": "Lean-checked implication ShortBound -> GlobalRegularityTorus for a local mild-solution formalization. ShortBound is an explicit, open premise. Not claimed: ShortBound, Fefferman (A) or (B), the converse of Tao's equivalence, equivalence with classical solutions.",
+ "declarations": {
+  "total": 47,
+  "theorems": 36,
+  "definitions": 11
+ },
+ "results": [
+  {
+   "id": "tao-01",
+   "declaration": "OpenObligations.Torus.Tao.mild_restrict",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 53,
+   "elaborated_type_pp_fullnames": "∀ {s ν T t : ℝ} {u₀ : OpenObligations.Torus.Field} {u : ℝ → OpenObligations.Torus.Field}, OpenObligations.Torus.MildSolution s ν T u₀ u → t ≤ T → OpenObligations.Torus.MildSolution s ν t u₀ u",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-mild-restrict",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-02",
+   "declaration": "OpenObligations.Torus.Tao.shortBound_iff_allTimes",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 63,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.ShortBound ↔ OpenObligations.Torus.Tao.ShortBoundAllTimes",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-shortBound-iff-allTimes",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-03",
+   "declaration": "OpenObligations.Torus.Tao.viscosityScaling_holds",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 80,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.ViscosityScaling",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-viscosityScaling-holds",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-04",
+   "declaration": "OpenObligations.Torus.Tao.subcriticalBootstrapMono_imp",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 111,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.SubcriticalBootstrapMono → OpenObligations.Torus.Tao.SubcriticalBootstrap",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-subcriticalBootstrapMono-imp",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-05",
+   "declaration": "OpenObligations.Torus.Tao.h1_iterate",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 122,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.DivFreePreserved → OpenObligations.Torus.Tao.RealPreserved → ∀ (G : ℝ → ℝ), Monotone G → (∀ (u₀ : OpenObligations.Torus.Field), (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) → OpenObligations.Torus.DivFree u₀ → OpenObligations.Torus.IsRealField u₀ → ∀ (T : ℝ), 0 < T → T ≤ 1 → ∀ (u : ℝ → OpenObligations.Torus.Field), OpenObligations.Torus.MildSolution 2 1 T u₀ u → ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ G (OpenObligations.Torus.hsNorm 1 u₀)) → ∀ (u₀ : OpenObligations.Torus.Field), (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) → OpenObligations.Torus.DivFree u₀ → OpenObligations.Torus.IsRealField u₀ → ∀ (Tstar : ENNReal) (u : ℝ → OpenObligations.Torus.Field), OpenObligations.Torus.IsMaximalMild 2 1 u₀ Tstar u → ∀ (n : ℕ) (t : ℝ), 0 ≤ t → ENNReal.ofReal t < Tstar → t ≤ ↑n → OpenObligations.Torus.hsNorm 1 (u t) ≤ (fun (x : ℝ) => Max.max (G x) x)^[n] (OpenObligations.Torus.hsNorm 1 u₀)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-h1-iterate",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-06",
+   "declaration": "OpenObligations.Torus.Tao.hsNormSq_nonneg'",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 169,
+   "elaborated_type_pp_fullnames": "∀ (s : ℝ) (u : OpenObligations.Torus.Field), 0 ≤ OpenObligations.Torus.hsNormSq s u",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S557-NSLIB-TAO5-hsNormSq-nonneg-",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": "not in the 37-row library deposit (accepted result only)"
+   }
+  },
+  {
+   "id": "tao-07",
+   "declaration": "OpenObligations.Torus.Tao.shortBound_implies_qualitative_mono",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 174,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.DivFreePreserved → OpenObligations.Torus.Tao.RealPreserved → OpenObligations.Torus.Tao.SubcriticalBootstrapMono → OpenObligations.Torus.Tao.ShortBound → OpenObligations.Torus.Tao.Qualitative",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": true,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-shortBound-implies-qualitative-mono",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-08",
+   "declaration": "OpenObligations.Torus.Tao.modeSq_pos'",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 214,
+   "elaborated_type_pp_fullnames": "∀ {k : OpenObligations.Torus.Mode}, k ≠ 0 → 0 < OpenObligations.Torus.modeSq k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S557-NSLIB-TAO5-modeSq-pos-",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": "not in the 37-row library deposit (accepted result only)"
+   }
+  },
+  {
+   "id": "tao-09",
+   "declaration": "OpenObligations.Torus.Tao.leray_algebra",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 223,
+   "elaborated_type_pp_fullnames": "∀ (a w : Fin 3 → ℂ) (m : ℂ), m ≠ 0 → ∑ i : Fin 3, a i * a i = m → ∑ i : Fin 3, a i * (w i - (∑ j : Fin 3, a j * w j) / m * a i) = 0",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-leray-algebra",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-10",
+   "declaration": "OpenObligations.Torus.Tao.leray_div",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 229,
+   "elaborated_type_pp_fullnames": "∀ (k : OpenObligations.Torus.Mode) (w : OpenObligations.Torus.Vec), ∑ i : Fin 3, ↑(k i) * OpenObligations.Torus.leray k w i = 0",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-leray-div",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-11",
+   "declaration": "OpenObligations.Torus.Tao.leray_field_div",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 238,
+   "elaborated_type_pp_fullnames": "∀ (w : OpenObligations.Torus.Field) (k : OpenObligations.Torus.Mode), ∑ i : Fin 3, ↑(k i) * OpenObligations.Torus.lerayField w k i = 0",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-leray-field-div",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-12",
+   "declaration": "OpenObligations.Torus.Tao.sum_k_integral_zero",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 240,
+   "elaborated_type_pp_fullnames": "∀ (k : OpenObligations.Torus.Mode) (F : ℝ → OpenObligations.Torus.Vec), (∀ (τ : ℝ), ∑ i : Fin 3, ↑(k i) * F τ i = 0) → ∀ (a b : ℝ), ∑ i : Fin 3, ↑(k i) * (∫ (τ : ℝ) in a..b, F τ) i = 0",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-sum-k-integral-zero",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-13",
+   "declaration": "OpenObligations.Torus.Tao.divFreePreserved_holds",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 253,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.DivFreePreserved",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-divFreePreserved-holds",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-14",
+   "declaration": "OpenObligations.Torus.Tao.modeSq_neg",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 281,
+   "elaborated_type_pp_fullnames": "∀ (k : OpenObligations.Torus.Mode), OpenObligations.Torus.modeSq (-k) = OpenObligations.Torus.modeSq k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-modeSq-neg",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-15",
+   "declaration": "OpenObligations.Torus.Tao.weight_neg",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 282,
+   "elaborated_type_pp_fullnames": "∀ (s : ℝ) (k : OpenObligations.Torus.Mode), OpenObligations.Torus.weight s (-k) = OpenObligations.Torus.weight s k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-weight-neg",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-16",
+   "declaration": "OpenObligations.Torus.Tao.heatMult_neg",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 283,
+   "elaborated_type_pp_fullnames": "∀ (ν t : ℝ) (k : OpenObligations.Torus.Mode), OpenObligations.Torus.heatMult ν t (-k) = OpenObligations.Torus.heatMult ν t k",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-heatMult-neg",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-17",
+   "declaration": "OpenObligations.Torus.Tao.conjFlip_conjFlip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 284,
+   "elaborated_type_pp_fullnames": "∀ (v : OpenObligations.Torus.Field), OpenObligations.Torus.Tao.conjFlip (OpenObligations.Torus.Tao.conjFlip v) = v",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-conjFlip-conjFlip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-18",
+   "declaration": "OpenObligations.Torus.Tao.conjFlip_sub",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 285,
+   "elaborated_type_pp_fullnames": "∀ (v w : OpenObligations.Torus.Field), OpenObligations.Torus.Tao.conjFlip (v - w) = OpenObligations.Torus.Tao.conjFlip v - OpenObligations.Torus.Tao.conjFlip w",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-conjFlip-sub",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-19",
+   "declaration": "OpenObligations.Torus.Tao.hsNormSqS_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 287,
+   "elaborated_type_pp_fullnames": "∀ (s : ℝ) (f : OpenObligations.Torus.Mode → ℂ), (OpenObligations.Torus.hsNormSqS s fun (k : OpenObligations.Torus.Mode) => Star.star (f (-k))) = OpenObligations.Torus.hsNormSqS s f",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-hsNormSqS-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-20",
+   "declaration": "OpenObligations.Torus.Tao.inHsS_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 292,
+   "elaborated_type_pp_fullnames": "∀ {s : ℝ} {f : OpenObligations.Torus.Mode → ℂ}, OpenObligations.Torus.InHsS s f → OpenObligations.Torus.InHsS s fun (k : OpenObligations.Torus.Mode) => Star.star (f (-k))",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-inHsS-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-21",
+   "declaration": "OpenObligations.Torus.Tao.inHs_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 296,
+   "elaborated_type_pp_fullnames": "∀ {s : ℝ} {u : OpenObligations.Torus.Field}, OpenObligations.Torus.InHs s u → OpenObligations.Torus.InHs s (OpenObligations.Torus.Tao.conjFlip u)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-inHs-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-22",
+   "declaration": "OpenObligations.Torus.Tao.hsNormSq_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 301,
+   "elaborated_type_pp_fullnames": "∀ (s : ℝ) (u : OpenObligations.Torus.Field), OpenObligations.Torus.hsNormSq s (OpenObligations.Torus.Tao.conjFlip u) = OpenObligations.Torus.hsNormSq s u",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-hsNormSq-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-23",
+   "declaration": "OpenObligations.Torus.Tao.leray_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 305,
+   "elaborated_type_pp_fullnames": "∀ (k : OpenObligations.Torus.Mode) (x : OpenObligations.Torus.Vec) (a : Fin 3), OpenObligations.Torus.leray k (fun (b : Fin 3) => Star.star (x b)) a = Star.star (OpenObligations.Torus.leray (-k) x a)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-leray-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-24",
+   "declaration": "OpenObligations.Torus.Tao.tsum_flip_aux",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 313,
+   "elaborated_type_pp_fullnames": "∀ (c : ℂ) (F H : OpenObligations.Torus.Mode → ℂ), (∀ (j : OpenObligations.Torus.Mode), F (-j) = -(starRingEnd ℂ) (H j)) → c * ∑' (j : OpenObligations.Torus.Mode), F j = -c * ∑' (j : OpenObligations.Torus.Mode), (starRingEnd ℂ) (H j)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-tsum-flip-aux",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-25",
+   "declaration": "OpenObligations.Torus.Tao.flip_term_algebra",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 320,
+   "elaborated_type_pp_fullnames": "∀ (x : Fin 3 → ℂ) (p q : Fin 3 → ℤ) (y : ℂ), (∑ i : Fin 3, (starRingEnd ℂ) (x i) * (↑(p i) + ↑(q i))) * (starRingEnd ℂ) y = -(starRingEnd ℂ) ((∑ i : Fin 3, x i * (-↑(p i) - ↑(q i))) * y)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-flip-term-algebra",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-26",
+   "declaration": "OpenObligations.Torus.Tao.nonlin_flip",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 328,
+   "elaborated_type_pp_fullnames": "∀ (u : OpenObligations.Torus.Field), OpenObligations.Torus.nonlin (OpenObligations.Torus.Tao.conjFlip u) = OpenObligations.Torus.Tao.conjFlip (OpenObligations.Torus.nonlin u)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-nonlin-flip",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-27",
+   "declaration": "OpenObligations.Torus.Tao.conjV_apply",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 349,
+   "elaborated_type_pp_fullnames": "∀ (v : OpenObligations.Torus.Vec), OpenObligations.Torus.Tao.conjV v = fun (i : Fin 3) => Star.star (v i)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-conjV-apply",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-28",
+   "declaration": "OpenObligations.Torus.Tao.conj_integral",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 352,
+   "elaborated_type_pp_fullnames": "∀ (F : ℝ → OpenObligations.Torus.Vec) (a b : ℝ), (fun (i : Fin 3) => Star.star ((∫ (τ : ℝ) in a..b, F τ) i)) = ∫ (τ : ℝ) in a..b, fun (i : Fin 3) => Star.star (F τ i)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-conj-integral",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-29",
+   "declaration": "OpenObligations.Torus.Tao.flip_integrand",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 372,
+   "elaborated_type_pp_fullnames": "∀ (ν tt : ℝ) (k : OpenObligations.Torus.Mode) (x : OpenObligations.Torus.Field) (i : Fin 3), Star.star (↑(OpenObligations.Torus.heatMult ν tt (-k)) * OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin x) (-k) i) = ↑(OpenObligations.Torus.heatMult ν tt k) * OpenObligations.Torus.lerayField (OpenObligations.Torus.nonlin (OpenObligations.Torus.Tao.conjFlip x)) k i",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-flip-integrand",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-30",
+   "declaration": "OpenObligations.Torus.Tao.flip_mild",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 379,
+   "elaborated_type_pp_fullnames": "∀ {s ν T : ℝ} {u₀ : OpenObligations.Torus.Field} {u : ℝ → OpenObligations.Torus.Field}, OpenObligations.Torus.MildSolution s ν T u₀ u → OpenObligations.Torus.IsRealField u₀ → OpenObligations.Torus.MildSolution s ν T u₀ fun (t : ℝ) => OpenObligations.Torus.Tao.conjFlip (u t)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-flip-mild",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-31",
+   "declaration": "OpenObligations.Torus.Tao.realPreserved_holds",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 416,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.RealPreserved",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-realPreserved-holds",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-32",
+   "declaration": "OpenObligations.Torus.Tao.bootPhi_mono",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 439,
+   "elaborated_type_pp_fullnames": "∀ {c0 : ℝ}, 0 < c0 → ∀ (M r : ℝ), Monotone fun (T : ℝ) => OpenObligations.Torus.Tao.BootPhi c0 T M r",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-bootPhi-mono",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-33",
+   "declaration": "OpenObligations.Torus.Tao.bootPhi_bound",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 448,
+   "elaborated_type_pp_fullnames": "∃ (c0 : ℝ), 0 < c0 ∧ ∀ (u₀ : OpenObligations.Torus.Field), (∀ (r : ℝ), OpenObligations.Torus.InHs r u₀) → OpenObligations.Torus.DivFree u₀ → OpenObligations.Torus.IsRealField u₀ → ∀ (T : ℝ), 0 ≤ T → ∀ (u : ℝ → OpenObligations.Torus.Field), OpenObligations.Torus.MildSolution 2 1 T u₀ u → ∀ (M : ℝ), (∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 1 (u t) ≤ M) → ∀ t ∈ Set.Icc 0 T, OpenObligations.Torus.hsNorm 2 (u t) ≤ OpenObligations.Torus.Tao.BootPhi c0 T M (OpenObligations.Torus.hsNorm 2 u₀)",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-bootPhi-bound",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-34",
+   "declaration": "OpenObligations.Torus.Tao.subcriticalBootstrapMono_holds",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 505,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.SubcriticalBootstrapMono",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": false,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": null,
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-subcriticalBootstrapMono-holds",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-35",
+   "declaration": "OpenObligations.Torus.Tao.qualitative_of_shortBound",
+   "kind": "theorem",
+   "role": "supporting",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 511,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.ShortBound → OpenObligations.Torus.Tao.Qualitative",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": true,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": "shortBound_implies_qualitative_unconditional",
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-shortBound-implies-qualitative-unconditional",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  },
+  {
+   "id": "tao-36",
+   "declaration": "OpenObligations.Torus.Tao.core_global_of_shortBound",
+   "kind": "theorem",
+   "role": "MAIN RESULT",
+   "source_file": "TaoShortBound/Tao_S547_filled.lean",
+   "source_line": 520,
+   "elaborated_type_pp_fullnames": "OpenObligations.Torus.Tao.ShortBound → OpenObligations.Torus.GlobalRegularityTorus",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "axiom_policy": "checked by TaoShortBound/Verification.lean on every build",
+   "conditional": true,
+   "ecr_statement_battery": "ACCEPT",
+   "former_name_in_internal_records": "shortBound_implies_core_global_unconditional",
+   "internal_acceptance": {
+    "order_id": "WO-S547-NSLIB-TAO3-shortBound-implies-core-global-unconditional",
+    "verdict": "ACCEPTED_STANDARD_AXIOMS",
+    "kernel_outcome": "KERNEL_CHECK_RC0_RECONCILED",
+    "library_deposit": {
+     "module": "ChaosVerified.NSLibrary.Tao_S547_filled",
+     "utc": "2026-10-22T19:24:10Z"
+    }
+   }
+  }
+ ],
+ "removed_from_the_accepted_source": [
+  "shortBound_implies_qualitative",
+  "qualitative_implies_core_global",
+  "shortBound_implies_core_global"
+ ]
+}
