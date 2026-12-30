@@ -12,4 +12,10 @@ lake build TaoShortBound 2>&1 | tee build.log; rc=${PIPESTATUS[0]}
 if grep -q "declaration uses .\{0,3\}sorry" build.log; then echo "RESULT: FAIL (the build reports declarations that use sorry; see build.log)"; exit 1; fi
 ( lake env lean TaoShortBound/Verification.lean && lake env lean TaoShortBound/ECR.lean ) > verification.out 2>&1; rc=$?
 [ "$rc" -eq 0 ] || { echo "RESULT: FAIL (verification exited $rc; see verification.out)"; cat verification.out | tail -20; exit 1; }
-./scripts/check-results.sh verification.out
+./scripts/check-results.sh verification.out || exit 1
+lake build Jacobs 2>&1 | tee build-v2.log; [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "RESULT: FAIL (lake build Jacobs)"; exit 1; }
+lake env lean AuditV2.lean > audit-v2.out 2>&1 || { cat audit-v2.out; exit 1; }
+cat audit-v2.out
+if grep -oE "depends on axioms: \[[^]]*\]" audit-v2.out | sed 's/.*\[//;s/\]//' | tr ',' '\n' | tr -d ' ' | grep -vxE 'propext|Classical.choice|Quot.sound|' ; then echo "RESULT: FAIL (axiom policy)"; exit 1; fi
+grep -q sorryAx audit-v2.out && { echo "RESULT: FAIL (sorryAx)"; exit 1; }
+echo "RESULT: PASS (version 0.2.0 audit)"
