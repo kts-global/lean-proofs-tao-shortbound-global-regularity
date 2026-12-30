@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this package, please cite it and the paper it formalizes part of."
-title: "Lean 4 - Proof - Tao ShortBound to Global Regularity"
+title: "Lean 4 - Proof - Tao ShortBound and Fefferman Statement (B) equivalence"
 repository-code: "https://github.com/kts-global/lean-proofs-tao-shortbound-global-regularity"
 type: software
 authors:
   - family-names: "Jacobs"
     given-names: "Tim"
     affiliation: "KTS Global"
-version: "0.1.0"
+    orcid: "https://orcid.org/0009-0008-7130-1448"
+version: "0.2.0"
 license: Apache-2.0
-abstract: "Lean 4.34.1 formalization of the implication ShortBound -> GlobalRegularityTorus for a local mild-solution formalization of the periodic Navier-Stokes system, with its exact import closure, pinned dependencies and an axiom/statement verification module. The premise ShortBound is open and is not claimed. Release candidate; not independently reviewed; no unproved declaration in the shipped closure; mild solutions."
+abstract: "Lean 4.34.1 proof that the encoded form of Fefferman's periodic Statement (B) is equivalent to a formalization of Tao's ShortBound. Both sides are open; this is not a solution. Includes the restricted-data results in the import closure. Not externally peer reviewed."
 keywords:
   - Lean 4
   - Navier-Stokes

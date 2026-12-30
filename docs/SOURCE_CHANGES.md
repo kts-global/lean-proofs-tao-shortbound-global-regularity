@@ -14,3 +14,6 @@ The 17 sorry-bodied open obligations of `Core.lean`, the 2 upstream placeholders
 
 ## New files (packaging only)
 `TaoShortBound/Verification.lean` (axiom policy and statement pins), `TaoShortBound/ECR.lean` (non-vacuity checks), `scripts/*`, documents, `LICENSE`.
+
+## Version 0.2.0
+`ComparatorChallenges/NavierStokesComplete.lean`, described above for version 0.1.0, is no longer shipped. It declared the same names as `NavierStokes/ComparatorDefinitions.lean`, so the two could not be imported together. `OpenObligations/Torus/Core.lean` now imports the latter.

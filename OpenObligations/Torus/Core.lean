@@ -1,12 +1,12 @@
 import Mathlib
-import ComparatorChallenges.NavierStokesComplete
+import NavierStokes.ComparatorDefinitions
 
 /-!
 # OpenObligations.Torus.Core (S476): the periodic local theory, as exact statements
 
 The originating project listed its open obligations in this file as unproved statements. This package ships none of them (they were removed, see docs/PRUNING.md). Nothing in this file is claimed as a result.
 The torus is the authors' ℝ³/ℤ³ (1-periodic: `IsOnePeriodic`), so the Fourier modes are `exp (2π i k·x)` and the heat rate is `4π²ν|k|²`.
-Their definitions (`OptionB`, `InitialVelocityConditionPeriodic`, `NavierStokesExistenceAndSmoothnessPeriodic`) are used unchanged.
+Their definitions (`InitialVelocityConditionPeriodic`, `NavierStokesExistenceAndSmoothnessPeriodic`) are used unchanged.
 -/
 
 open scoped BigOperators Real

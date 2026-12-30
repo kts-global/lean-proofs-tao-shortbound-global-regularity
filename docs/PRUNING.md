@@ -13,3 +13,6 @@ The same-named declarations used by the Tao proof (for example `Restart.K5_uniqu
 Checked by running the build: this release builds (8,959 jobs), all 47 declarations still depend only on `propext`, `Classical.choice`, `Quot.sound`, and the build log has 0 sorry warnings. `scripts/verify-online.sh` now fails if the build log has any.
 
 What this changes for authorship and attribution: `Core.lean` and `NavierStokesComplete.lean` are no longer identical to the originating files. The originating project keeps the obligations; an earlier candidate still contained them. The removed text is not reproduced here.
+
+## Version 0.2.0
+`ComparatorChallenges/NavierStokesComplete.lean`, described above for version 0.1.0, is no longer shipped. It declared the same names as `NavierStokes/ComparatorDefinitions.lean`, so the two could not be imported together. `OpenObligations/Torus/Core.lean` now imports the latter.

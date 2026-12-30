@@ -19,3 +19,6 @@ It does **not** change the recorded authorship of the proofs: the records list t
 
 ## Packaging additions
 `TaoShortBound.lean`, `TaoShortBound/Verification.lean`, `TaoShortBound/ECR.lean`, `lakefile.toml`, `lake-manifest.json` (the originating project's resolved manifest minus the two root-only requirements this package does not use), `lean-toolchain`, `LICENSE`, documents, scripts, evidence. Internal `Sxxx` tags in comments are internal session labels with no meaning outside the originating project.
+
+## Version 0.2.0
+`ComparatorChallenges/NavierStokesComplete.lean`, described above for version 0.1.0, is no longer shipped. It declared the same names as `NavierStokes/ComparatorDefinitions.lean`, so the two could not be imported together. `OpenObligations/Torus/Core.lean` now imports the latter.

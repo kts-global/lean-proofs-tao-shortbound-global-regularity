@@ -1,18 +1,12 @@
 name = "TaoShortBound"
-version = "0.1.0"
-defaultTargets = ["TaoShortBound"]
+version = "0.2.0"
+defaultTargets = ["TaoShortBound", "Jacobs"]
 
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
-
-# The one third-party-derived source in the closure (modified copy of the Formal Conjectures
-# Navier-Stokes file; see NOTICE and docs/PROVENANCE.md). Only this module is built from it.
-[[lean_lib]]
-name = "ComparatorChallenges"
-globs = ["ComparatorChallenges.NavierStokesComplete"]
 
 # The CHAOS/KTS periodic local theory used by the Tao file (29 modules). rc2 removed the sorry-bodied
 # open obligations rc1 shipped; see docs/PRUNING.md.
@@ -23,3 +17,8 @@ globs = ["OpenObligations.+"]
 [[lean_lib]]
 name = "TaoShortBound"
 globs = ["TaoShortBound", "TaoShortBound.+"]
+
+# Version 0.2.0: the classical equivalence and its import closure.
+[[lean_lib]]
+name = "Jacobs"
+globs = ["ClayStatement.Fefferman", "E34P6Bind", "E35P3Joint", "E35P4A", "E35P4B", "E35P4C", "E35P4D", "E35P4E", "E35P4F", "E35P4G", "E35P4H", "E36C_LocalK12", "E36D_BlowupShape", "E36_DatumBound", "E37P10_Fail_v3", "E37P11_Conv_v2", "E37P11_Core_v1", "E37P12_AE_v1", "E37P12_Gron_v1", "E37P12_Quad_v1", "E37P13_EnvSol_v1", "E37P13_Env_v1", "E37P13_Sharp_v1", "E37P13_Small2_v1", "E37P13_Small_v1", "E37P13_Unc_v2", "E37P14_Bar_v1", "E37P14_Closed2_v2", "E37P14_Closed_v1", "E37P14_Dec_v1", "E37P14_Sqrt_v1", "E37P15_Direct_v2", "E37P15_Young_v2", "E37P16_Bind_v1", "E37P16_Centred_v1", "E37P16_Lattice_v1", "E37P16_Perp_v1", "E37P16_Spread_v1", "E37P17_DirBind_v1", "E37P17_DirClosed_v1", "E37P17_DirSqrt_v1", "E37P18_General_v1", "E37P19_Barrier_v1", "E37P19_FullRate_v3", "E37P19_Join_v2", "E37P19_Theta_v3", "E37P20_Balanced_v1", "E37P20_Boundary_v3", "E37P20_Entry_v1", "E37P20_Global_v1", "E37P20_Lattice_v2", "E37P20_Mean_v1", "E37P20_Physical_v1", "E37P20_Region_v2", "E37P21_Energy_v3", "E37P21_Expand_v2", "E37P21_Gradient_v2", "E37P21_Physical_v3", "E37P21_Scale_v2", "E37P21_Spectral_v2", "E37P22_Data_v2", "E37P22_Decay_v2", "E37P22_Flow_v4", "E37P22_Limit_v1", "E37P22_Tower_v3", "E37P22_Whole_v3", "E37P23_Method_v2", "E37P23_Region_v2", "E37P23_Sharpen_v1", "E37P23_Window_v2", "E37P24_JacobsFlux_v2", "E37P24_JacobsResidual_v2", "E37P24_JacobsTransfer_v4", "E37P26_Agmon_v2", "E37P26_Equivalence_v1", "E37P26_Quotient_v1", "E37P26_Rate_v3", "E37P26_Remainder_v1", "E37P27_Envelope_v1", "E37P27_Escape_v2", "E37P27_Hidden_v1", "E37P28_Moments_v3", "E37P29_Boundary_v1", "E37P29_Centred_v1", "E37P29_Floor_v2", "E37P29_Lattice_v1", "E37P29_Preserve_v2", "E37P29_Region_v1", "E37P29_Torus_v1", "E37P29_Whole_v4", "E37P30_Remaining_v1", "E37P30_Wiener_v1", "E37P31_Identity_v1", "E37P32_Decay_v1", "E37P32_Energy_v2", "E37P32_Model_v2", "E37P32_Rate_v1", "E37P32_Witness_v4", "E37P33_Planar_v2", "E37P33_Shear_v3", "E37P34_Middle_v3", "E37P34_Physical_v1", "E37P34_Synth_v1", "E37P35_Bilin_v2", "E37P35_Near_v2", "E37P35_Planar2D_v2", "E37P36_Split_v2", "E37P37_Converse_v2", "E37P38_Classical_v3", "E37P38_Endpoint_v3", "E37P4_Bridge_v1", "E37P4_Core_v1", "E37P8_Cont_v1", "E37P8_Duh_v3", "E37P8_Gal_v3", "E37P8_NL_v1", "E37P8_Out_v1", "E37P9_Comp_v1", "E37P9_Forms_v1", "E37P9_Gain_v2", "E37_EnergyIdentity", "E37_WhatSurvives", "NavierStokes.ComparatorBridge", "NavierStokes.ComparatorDefinitions", "NavierStokes.PeriodicIntegration", "NavierStokes.PeriodicUniqueness", "NavierStokes.PeriodicViscosityUniqueness", "NavierStokes.ProblemStatement", "NavierStokes.R3.ProblemStatement", "Review_LogWindow"]
