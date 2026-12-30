@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.0
+- Adds the equivalence of the encoded Statement (B) with `ShortBound`, the converse direction, and their import closure. Statements in `docs/STATEMENTS_V2.md`. `OpenObligations/**` and the Tao file are unchanged.
+
 ## 0.1.0
 - The README opens with the conditional / mild-solutions statement; the author is credited as Tim Jacobs (KTS Global) in CITATION.cff, README and docs/PROVENANCE.md (operator-supplied attribution). No Lean source changed.
 - Repository name and title follow the community naming convention (`lean-proofs-<proof-name>`; title "Lean 4 - Proof - Tao ShortBound to Global Regularity" as GitHub description, README H1 and CITATION title). No Lean source changed since the previous candidate.
