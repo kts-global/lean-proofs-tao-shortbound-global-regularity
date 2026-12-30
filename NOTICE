@@ -2,12 +2,6 @@ Tao short-bound implication - Lean community package
 
 First-party files are licensed under the Apache License, Version 2.0 (LICENSE).
 
-Third-party-derived file:
-  ComparatorChallenges/NavierStokesComplete.lean
-  Copyright 2026 The Formal Conjectures Authors. Licensed under the Apache License, Version 2.0. This file has been modified from its original form
-  (per its own header; this package additionally removes the two placeholder declarations navier_stokes_clay_via_C/_via_D, see docs/PRUNING.md). Source named in the file: google-deepmind/formal-conjectures, FormalConjectures/Millenium/NavierStokes.lean at commit
-  8bf45ed70d48b2b2a501de9c00b26bfa38c573ee. The licence text is in third_party/formal-conjectures/LICENSE.
-
 Mathematics cited (not redistributed): T. Tao, "A quantitative formulation of the global regularity problem for the periodic Navier-Stokes equation",
 Dynamics of PDE 4 (2007), 293-302; arXiv:0710.1604.
 
@@ -17,4 +11,5 @@ import-graph, lean4-cli, and the Lean 4 toolchain. Their licences are those of t
 Upstream-derived files under NavierStokes/ (ProblemStatement, R3/ProblemStatement, PeriodicViscosityUniqueness, PeriodicUniqueness,
   ComparatorBridge, PeriodicIntegration, ComparatorDefinitions) come from OpenAI, openai/NavierStokesAndEuler at commit
   f9e8bc5b38b6e212696e8a30e3e91517af887bbd (Apache-2.0); comments removed, and in places an import line changed.
-  NavierStokes/ComparatorDefinitions.lean keeps its Formal Conjectures Authors header.
+  NavierStokes/ComparatorDefinitions.lean keeps its Formal Conjectures Authors header (Copyright 2026 The Formal Conjectures Authors, Apache-2.0,
+  modified; licence text in third_party/formal-conjectures/LICENSE).

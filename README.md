@@ -49,13 +49,13 @@ Both run the token scan, a Lean build of this project's sources, then `TaoShortB
 ## Layout
 - `TaoShortBound/Tao_S547_filled.lean` - the Tao source, derived from the accepted file (`docs/SOURCE_CHANGES.md`).
 - `TaoShortBound/Verification.lean`, `TaoShortBound/ECR.lean` - packaging: axiom policy, statement pins, non-vacuity checks. No accepted statement or proof is changed by them.
-- `OpenObligations/**` (29 modules) and `ComparatorChallenges/NavierStokesComplete.lean` - the exact import closure; it contains no unproved declaration (`docs/PRUNING.md`).
+- `OpenObligations/**` (29 modules) and `NavierStokes/ComparatorDefinitions.lean` - the import closure; it contains no unproved declaration (`docs/PRUNING.md`).
 - `results.json`, `docs/`, `evidence/`, `scripts/`, `RELEASE_MANIFEST.json`.
 
 Start with `STATUS.md`, `docs/STATEMENTS.md`, `docs/ECR.md`, `docs/PROVENANCE_DIFF.md` and `docs/KNOWN_LIMITATIONS.md`.
 
 ## Licence
-Apache License 2.0 (`LICENSE`), unmodified. `ComparatorChallenges/NavierStokesComplete.lean` is a modified copy of a Formal Conjectures file and keeps its own Apache-2.0 header and attribution (`NOTICE`, `third_party/formal-conjectures/`). Dependencies (Mathlib, Lean, ...) are fetched from their own repositories under their own licences.
+Apache License 2.0 (`LICENSE`), unmodified. `NavierStokes/ComparatorDefinitions.lean` is a modified copy of a Formal Conjectures file and keeps its own Apache-2.0 header and attribution (`NOTICE`, `third_party/formal-conjectures/`). Dependencies (Mathlib, Lean, ...) are fetched from their own repositories under their own licences.
 
 ## Attribution
 Package author: Tim Jacobs (KTS Global). This is operator-supplied attribution (recorded 2026-11-02); see `docs/PROVENANCE.md` for what it does and does not cover. The publishing organisation is `kts-global`.
