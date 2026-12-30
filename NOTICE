@@ -13,3 +13,8 @@ Dynamics of PDE 4 (2007), 293-302; arXiv:0710.1604.
 
 Dependencies (not redistributed in this repository; pinned in lake-manifest.json): Mathlib, Batteries, Aesop, Qq, ProofWidgets4, Plausible, LeanSearchClient,
 import-graph, lean4-cli, and the Lean 4 toolchain. Their licences are those of their repositories.
+
+Upstream-derived files under NavierStokes/ (ProblemStatement, R3/ProblemStatement, PeriodicViscosityUniqueness, PeriodicUniqueness,
+  ComparatorBridge, PeriodicIntegration, ComparatorDefinitions) come from OpenAI, openai/NavierStokesAndEuler at commit
+  f9e8bc5b38b6e212696e8a30e3e91517af887bbd (Apache-2.0); comments removed, and in places an import line changed.
+  NavierStokes/ComparatorDefinitions.lean keeps its Formal Conjectures Authors header.
